@@ -1,33 +1,60 @@
-# University Chaos - Backend 
+# University Chaos – Smart Registration & Fee Portal
 
-Node + Express + SQLite (better-sqlite3). No database server needed.
+A university registration and fee management portal built with React, Node.js, Express and SQLite.
 
-## Run
-    cd backend
-    npm install
-    npm run seed        # loads the provided dataset (repeatable, wipes the DB)
-    npm start           # API on http://localhost:5000
-    npm run verify      # 64 automatic checks (dataset answers + edge cases)
-    npm run loadtest    # 50 simultaneous requests at a 5-seat course (server must be running) -> exactly 5 succeed
+## Features
 
-## Accounts (password)
-ADMIN-001 / Admin@123 | TCH-001 / Teacher@123 | FA24-BCS-001 (paid), FA24-BCS-003 (unpaid), FA24-BAI-002 (17 credits),
-FA25-BCS-001 (window closed), FA25-BCS-002 (defaulter): all students use Student@123
+- Student registration and course enrollment
+- Course management
+- Fee and payment management
+- Admin and teacher dashboards
+- Registration scheduling
+- Seat availability and capacity control
+- Academic grading and GPA calculation
+- Payment verification ledger
+- Load testing and automated verification
+
+## Technology Stack
+
+- Frontend: React (CDN), HTML, CSS, JavaScript
+- Backend: Node.js and Express
+- Database: SQLite with better-sqlite3
+
+## Run Locally
+
+```bash
+cd backend
+npm install
+npm run seed
+npm start
+```
+
+Open: http://localhost:5000
+
+## Testing
+
+```bash
+npm run verify
+npm run loadtest
+```
+
+The verification script runs 64 automatic checks.
+
+The load test checks 50 simultaneous requests against a course with 5 available seats. Expected result: exactly 5 successful registrations.
+
+## Demo Accounts
+
+- Admin: `ADMIN-001` / `Admin@123`
+- Teacher: `TCH-001` / `Teacher@123`
+- Students: use `Student@123`
 
 ## Notes
-- Seats: single atomic `UPDATE courses SET enrolledCount=enrolledCount+1 WHERE id=? AND enrolledCount<totalSeats`, plus a DB CHECK(enrolledCount<=totalSeats).
-- Payment is idempotent (guarded UPDATE generated->paid); every payment is chained in a SHA-256 ledger (GET /api/admin/ledger/verify).
-- Registration windows are shifted at seed time to cover "now". Staggered slots are shown to students; blocking is off by default (PATCH /api/admin/settings {"enforceSlots":true}).
-- Grading scale: A>=85 4.0, A- 80 3.67, B+ 75 3.33, B 70 3.0, B- 65 2.67, C+ 60 2.33, C 55 2.0, D 50 1.0, F <50 0.
-- Frontend: React single page in frontend/dist/index.html, served by the backend (no build step; needs internet for the React CDN).
 
-Open http://localhost:5000 after `npm start`.
+- SQLite handles seat allocation atomically.
+- Payments are idempotent and recorded in a SHA-256 chained ledger.
+- Registration windows are adjusted during seeding for the demo.
+- Early-slot blocking is disabled by default.
 
-## Load test
-With the server running, in `backend`: `npm run loadtest`. Expected: 50 simultaneous requests at a 5-seat course, exactly 5 succeed.
+## Project
 
-## Load-handling techniques
-Staggered slots (Admin > Schedule > Block early access), pagination and filtering, database indexes, short course-list cache, rate limiting on login and registration, lightweight responses, loading and retry states.
-
-## Known limitations
-The React frontend is one file loaded from a CDN (internet required). Confirmations use browser dialogs. Early-slot blocking is off by default so the demo works at any time. Teachers are not restricted to their own courses. With more time: a bundled build, live seat updates, QR code and PDF challan.
+University Chaos – CITE 2026 Web Hackathon
