@@ -1,0 +1,1202 @@
+[
+  {
+    "rollNumber": "FA23-BAI-001",
+    "semester": 8,
+    "slotStart": "2027-01-05T09:00:00+05:00",
+    "slotEnd": "2027-01-05T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA23-BAI-002",
+    "semester": 8,
+    "slotStart": "2027-01-05T09:00:00+05:00",
+    "slotEnd": "2027-01-05T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA23-BAI-003",
+    "semester": 8,
+    "slotStart": "2027-01-05T09:00:00+05:00",
+    "slotEnd": "2027-01-05T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA23-BAI-004",
+    "semester": 8,
+    "slotStart": "2027-01-05T09:00:00+05:00",
+    "slotEnd": "2027-01-05T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA23-BAI-005",
+    "semester": 8,
+    "slotStart": "2027-01-05T09:00:00+05:00",
+    "slotEnd": "2027-01-05T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA23-BAI-006",
+    "semester": 8,
+    "slotStart": "2027-01-05T09:00:00+05:00",
+    "slotEnd": "2027-01-05T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA23-BAI-007",
+    "semester": 8,
+    "slotStart": "2027-01-05T09:00:00+05:00",
+    "slotEnd": "2027-01-05T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA23-BAI-008",
+    "semester": 8,
+    "slotStart": "2027-01-05T09:00:00+05:00",
+    "slotEnd": "2027-01-05T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA23-BAI-009",
+    "semester": 8,
+    "slotStart": "2027-01-05T09:00:00+05:00",
+    "slotEnd": "2027-01-05T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA23-BCS-001",
+    "semester": 8,
+    "slotStart": "2027-01-05T09:00:00+05:00",
+    "slotEnd": "2027-01-05T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA23-BCS-002",
+    "semester": 8,
+    "slotStart": "2027-01-05T09:00:00+05:00",
+    "slotEnd": "2027-01-05T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA23-BCS-003",
+    "semester": 8,
+    "slotStart": "2027-01-05T09:00:00+05:00",
+    "slotEnd": "2027-01-05T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA23-BCS-004",
+    "semester": 8,
+    "slotStart": "2027-01-05T09:00:00+05:00",
+    "slotEnd": "2027-01-05T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA23-BCS-005",
+    "semester": 8,
+    "slotStart": "2027-01-05T09:00:00+05:00",
+    "slotEnd": "2027-01-05T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA23-BCS-006",
+    "semester": 8,
+    "slotStart": "2027-01-05T09:00:00+05:00",
+    "slotEnd": "2027-01-05T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA23-BCS-007",
+    "semester": 8,
+    "slotStart": "2027-01-05T09:00:00+05:00",
+    "slotEnd": "2027-01-05T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA23-BCS-008",
+    "semester": 8,
+    "slotStart": "2027-01-05T09:00:00+05:00",
+    "slotEnd": "2027-01-05T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA23-BCS-009",
+    "semester": 8,
+    "slotStart": "2027-01-05T09:00:00+05:00",
+    "slotEnd": "2027-01-05T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA23-BCS-010",
+    "semester": 8,
+    "slotStart": "2027-01-05T09:00:00+05:00",
+    "slotEnd": "2027-01-05T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA23-BCS-011",
+    "semester": 8,
+    "slotStart": "2027-01-05T09:00:00+05:00",
+    "slotEnd": "2027-01-05T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA23-BSE-001",
+    "semester": 8,
+    "slotStart": "2027-01-05T09:15:00+05:00",
+    "slotEnd": "2027-01-05T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA23-BSE-002",
+    "semester": 8,
+    "slotStart": "2027-01-05T09:15:00+05:00",
+    "slotEnd": "2027-01-05T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA23-BSE-003",
+    "semester": 8,
+    "slotStart": "2027-01-05T09:15:00+05:00",
+    "slotEnd": "2027-01-05T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA23-BSE-004",
+    "semester": 8,
+    "slotStart": "2027-01-05T09:15:00+05:00",
+    "slotEnd": "2027-01-05T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA23-BSE-005",
+    "semester": 8,
+    "slotStart": "2027-01-05T09:15:00+05:00",
+    "slotEnd": "2027-01-05T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA23-BSE-006",
+    "semester": 8,
+    "slotStart": "2027-01-05T09:15:00+05:00",
+    "slotEnd": "2027-01-05T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA23-BSE-007",
+    "semester": 8,
+    "slotStart": "2027-01-05T09:15:00+05:00",
+    "slotEnd": "2027-01-05T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA23-BSE-008",
+    "semester": 8,
+    "slotStart": "2027-01-05T09:15:00+05:00",
+    "slotEnd": "2027-01-05T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA23-BSE-009",
+    "semester": 8,
+    "slotStart": "2027-01-05T09:15:00+05:00",
+    "slotEnd": "2027-01-05T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA23-BSE-010",
+    "semester": 8,
+    "slotStart": "2027-01-05T09:15:00+05:00",
+    "slotEnd": "2027-01-05T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BAI-001",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:00:00+05:00",
+    "slotEnd": "2027-01-06T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BAI-002",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:00:00+05:00",
+    "slotEnd": "2027-01-06T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BAI-003",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:00:00+05:00",
+    "slotEnd": "2027-01-06T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BAI-004",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:00:00+05:00",
+    "slotEnd": "2027-01-06T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BAI-005",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:00:00+05:00",
+    "slotEnd": "2027-01-06T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BAI-006",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:00:00+05:00",
+    "slotEnd": "2027-01-06T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BAI-007",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:00:00+05:00",
+    "slotEnd": "2027-01-06T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BAI-008",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:00:00+05:00",
+    "slotEnd": "2027-01-06T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BAI-009",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:00:00+05:00",
+    "slotEnd": "2027-01-06T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BAI-010",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:00:00+05:00",
+    "slotEnd": "2027-01-06T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BAI-011",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:00:00+05:00",
+    "slotEnd": "2027-01-06T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BAI-012",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:00:00+05:00",
+    "slotEnd": "2027-01-06T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BAI-013",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:00:00+05:00",
+    "slotEnd": "2027-01-06T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BAI-014",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:00:00+05:00",
+    "slotEnd": "2027-01-06T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BAI-015",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:00:00+05:00",
+    "slotEnd": "2027-01-06T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BAI-016",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:00:00+05:00",
+    "slotEnd": "2027-01-06T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BAI-017",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:00:00+05:00",
+    "slotEnd": "2027-01-06T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BAI-018",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:00:00+05:00",
+    "slotEnd": "2027-01-06T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BAI-019",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:00:00+05:00",
+    "slotEnd": "2027-01-06T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BAI-020",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:00:00+05:00",
+    "slotEnd": "2027-01-06T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BAI-021",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:15:00+05:00",
+    "slotEnd": "2027-01-06T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BAI-022",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:15:00+05:00",
+    "slotEnd": "2027-01-06T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BAI-023",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:15:00+05:00",
+    "slotEnd": "2027-01-06T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BCS-001",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:15:00+05:00",
+    "slotEnd": "2027-01-06T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BCS-002",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:15:00+05:00",
+    "slotEnd": "2027-01-06T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BCS-003",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:15:00+05:00",
+    "slotEnd": "2027-01-06T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BCS-004",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:15:00+05:00",
+    "slotEnd": "2027-01-06T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BCS-005",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:15:00+05:00",
+    "slotEnd": "2027-01-06T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BCS-006",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:15:00+05:00",
+    "slotEnd": "2027-01-06T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BCS-007",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:15:00+05:00",
+    "slotEnd": "2027-01-06T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BCS-008",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:15:00+05:00",
+    "slotEnd": "2027-01-06T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BCS-009",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:15:00+05:00",
+    "slotEnd": "2027-01-06T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BCS-010",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:15:00+05:00",
+    "slotEnd": "2027-01-06T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BCS-011",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:15:00+05:00",
+    "slotEnd": "2027-01-06T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BCS-012",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:15:00+05:00",
+    "slotEnd": "2027-01-06T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BCS-013",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:15:00+05:00",
+    "slotEnd": "2027-01-06T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BCS-014",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:15:00+05:00",
+    "slotEnd": "2027-01-06T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BCS-015",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:15:00+05:00",
+    "slotEnd": "2027-01-06T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BCS-016",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:15:00+05:00",
+    "slotEnd": "2027-01-06T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BCS-017",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:15:00+05:00",
+    "slotEnd": "2027-01-06T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BCS-018",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:30:00+05:00",
+    "slotEnd": "2027-01-06T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BCS-019",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:30:00+05:00",
+    "slotEnd": "2027-01-06T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BCS-020",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:30:00+05:00",
+    "slotEnd": "2027-01-06T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BCS-021",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:30:00+05:00",
+    "slotEnd": "2027-01-06T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BCS-022",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:30:00+05:00",
+    "slotEnd": "2027-01-06T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BCS-023",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:30:00+05:00",
+    "slotEnd": "2027-01-06T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BCS-024",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:30:00+05:00",
+    "slotEnd": "2027-01-06T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BCS-025",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:30:00+05:00",
+    "slotEnd": "2027-01-06T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BSE-001",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:30:00+05:00",
+    "slotEnd": "2027-01-06T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BSE-002",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:30:00+05:00",
+    "slotEnd": "2027-01-06T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BSE-003",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:30:00+05:00",
+    "slotEnd": "2027-01-06T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BSE-004",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:30:00+05:00",
+    "slotEnd": "2027-01-06T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BSE-005",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:30:00+05:00",
+    "slotEnd": "2027-01-06T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BSE-006",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:30:00+05:00",
+    "slotEnd": "2027-01-06T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BSE-007",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:30:00+05:00",
+    "slotEnd": "2027-01-06T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BSE-008",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:30:00+05:00",
+    "slotEnd": "2027-01-06T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BSE-009",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:30:00+05:00",
+    "slotEnd": "2027-01-06T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BSE-010",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:30:00+05:00",
+    "slotEnd": "2027-01-06T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BSE-011",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:30:00+05:00",
+    "slotEnd": "2027-01-06T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BSE-012",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:30:00+05:00",
+    "slotEnd": "2027-01-06T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BSE-013",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:45:00+05:00",
+    "slotEnd": "2027-01-06T10:00:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BSE-014",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:45:00+05:00",
+    "slotEnd": "2027-01-06T10:00:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BSE-015",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:45:00+05:00",
+    "slotEnd": "2027-01-06T10:00:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BSE-016",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:45:00+05:00",
+    "slotEnd": "2027-01-06T10:00:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BSE-017",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:45:00+05:00",
+    "slotEnd": "2027-01-06T10:00:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BSE-018",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:45:00+05:00",
+    "slotEnd": "2027-01-06T10:00:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BSE-019",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:45:00+05:00",
+    "slotEnd": "2027-01-06T10:00:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BSE-020",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:45:00+05:00",
+    "slotEnd": "2027-01-06T10:00:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BSE-021",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:45:00+05:00",
+    "slotEnd": "2027-01-06T10:00:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BSE-022",
+    "semester": 6,
+    "slotStart": "2027-01-06T09:45:00+05:00",
+    "slotEnd": "2027-01-06T10:00:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BAI-001",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:00:00+05:00",
+    "slotEnd": "2027-01-07T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BAI-002",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:00:00+05:00",
+    "slotEnd": "2027-01-07T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BAI-003",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:00:00+05:00",
+    "slotEnd": "2027-01-07T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BAI-004",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:00:00+05:00",
+    "slotEnd": "2027-01-07T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BAI-005",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:00:00+05:00",
+    "slotEnd": "2027-01-07T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BAI-006",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:00:00+05:00",
+    "slotEnd": "2027-01-07T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BAI-007",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:00:00+05:00",
+    "slotEnd": "2027-01-07T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BAI-008",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:00:00+05:00",
+    "slotEnd": "2027-01-07T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BAI-009",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:00:00+05:00",
+    "slotEnd": "2027-01-07T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BAI-010",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:00:00+05:00",
+    "slotEnd": "2027-01-07T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BAI-011",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:00:00+05:00",
+    "slotEnd": "2027-01-07T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BAI-012",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:00:00+05:00",
+    "slotEnd": "2027-01-07T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BAI-013",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:00:00+05:00",
+    "slotEnd": "2027-01-07T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BAI-014",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:00:00+05:00",
+    "slotEnd": "2027-01-07T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BAI-015",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:00:00+05:00",
+    "slotEnd": "2027-01-07T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BAI-016",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:00:00+05:00",
+    "slotEnd": "2027-01-07T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BAI-017",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:00:00+05:00",
+    "slotEnd": "2027-01-07T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BAI-018",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:00:00+05:00",
+    "slotEnd": "2027-01-07T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BAI-019",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:00:00+05:00",
+    "slotEnd": "2027-01-07T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BCS-001",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:00:00+05:00",
+    "slotEnd": "2027-01-07T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BCS-002",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:15:00+05:00",
+    "slotEnd": "2027-01-07T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BCS-003",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:15:00+05:00",
+    "slotEnd": "2027-01-07T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BCS-004",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:15:00+05:00",
+    "slotEnd": "2027-01-07T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BCS-005",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:15:00+05:00",
+    "slotEnd": "2027-01-07T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BCS-006",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:15:00+05:00",
+    "slotEnd": "2027-01-07T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BCS-007",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:15:00+05:00",
+    "slotEnd": "2027-01-07T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BCS-008",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:15:00+05:00",
+    "slotEnd": "2027-01-07T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BCS-009",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:15:00+05:00",
+    "slotEnd": "2027-01-07T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BCS-010",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:15:00+05:00",
+    "slotEnd": "2027-01-07T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BCS-011",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:15:00+05:00",
+    "slotEnd": "2027-01-07T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BCS-012",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:15:00+05:00",
+    "slotEnd": "2027-01-07T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BCS-013",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:15:00+05:00",
+    "slotEnd": "2027-01-07T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BCS-014",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:15:00+05:00",
+    "slotEnd": "2027-01-07T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BCS-015",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:15:00+05:00",
+    "slotEnd": "2027-01-07T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BCS-016",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:15:00+05:00",
+    "slotEnd": "2027-01-07T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BCS-017",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:15:00+05:00",
+    "slotEnd": "2027-01-07T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BCS-018",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:15:00+05:00",
+    "slotEnd": "2027-01-07T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BCS-019",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:15:00+05:00",
+    "slotEnd": "2027-01-07T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BCS-020",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:15:00+05:00",
+    "slotEnd": "2027-01-07T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BCS-021",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:15:00+05:00",
+    "slotEnd": "2027-01-07T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BCS-022",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:30:00+05:00",
+    "slotEnd": "2027-01-07T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BSE-001",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:30:00+05:00",
+    "slotEnd": "2027-01-07T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BSE-002",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:30:00+05:00",
+    "slotEnd": "2027-01-07T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BSE-003",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:30:00+05:00",
+    "slotEnd": "2027-01-07T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BSE-004",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:30:00+05:00",
+    "slotEnd": "2027-01-07T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BSE-005",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:30:00+05:00",
+    "slotEnd": "2027-01-07T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BSE-006",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:30:00+05:00",
+    "slotEnd": "2027-01-07T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BSE-007",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:30:00+05:00",
+    "slotEnd": "2027-01-07T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BSE-008",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:30:00+05:00",
+    "slotEnd": "2027-01-07T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BSE-009",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:30:00+05:00",
+    "slotEnd": "2027-01-07T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BSE-010",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:30:00+05:00",
+    "slotEnd": "2027-01-07T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BSE-011",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:30:00+05:00",
+    "slotEnd": "2027-01-07T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BSE-012",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:30:00+05:00",
+    "slotEnd": "2027-01-07T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BSE-013",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:30:00+05:00",
+    "slotEnd": "2027-01-07T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BSE-014",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:30:00+05:00",
+    "slotEnd": "2027-01-07T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BSE-015",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:30:00+05:00",
+    "slotEnd": "2027-01-07T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BSE-016",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:30:00+05:00",
+    "slotEnd": "2027-01-07T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BSE-017",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:30:00+05:00",
+    "slotEnd": "2027-01-07T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BSE-018",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:30:00+05:00",
+    "slotEnd": "2027-01-07T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BSE-019",
+    "semester": 4,
+    "slotStart": "2027-01-07T09:30:00+05:00",
+    "slotEnd": "2027-01-07T09:45:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BAI-001",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:00:00+05:00",
+    "slotEnd": "2027-01-08T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BAI-002",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:00:00+05:00",
+    "slotEnd": "2027-01-08T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BAI-003",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:00:00+05:00",
+    "slotEnd": "2027-01-08T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BAI-004",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:00:00+05:00",
+    "slotEnd": "2027-01-08T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BAI-005",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:00:00+05:00",
+    "slotEnd": "2027-01-08T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BAI-006",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:00:00+05:00",
+    "slotEnd": "2027-01-08T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BAI-007",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:00:00+05:00",
+    "slotEnd": "2027-01-08T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BAI-008",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:00:00+05:00",
+    "slotEnd": "2027-01-08T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BAI-009",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:00:00+05:00",
+    "slotEnd": "2027-01-08T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BAI-010",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:00:00+05:00",
+    "slotEnd": "2027-01-08T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BAI-011",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:00:00+05:00",
+    "slotEnd": "2027-01-08T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BAI-012",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:00:00+05:00",
+    "slotEnd": "2027-01-08T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BAI-013",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:00:00+05:00",
+    "slotEnd": "2027-01-08T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BCS-001",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:00:00+05:00",
+    "slotEnd": "2027-01-08T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BCS-002",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:00:00+05:00",
+    "slotEnd": "2027-01-08T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BCS-003",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:00:00+05:00",
+    "slotEnd": "2027-01-08T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BCS-004",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:00:00+05:00",
+    "slotEnd": "2027-01-08T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BCS-005",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:00:00+05:00",
+    "slotEnd": "2027-01-08T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BCS-006",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:00:00+05:00",
+    "slotEnd": "2027-01-08T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BCS-007",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:00:00+05:00",
+    "slotEnd": "2027-01-08T09:15:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BCS-008",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:15:00+05:00",
+    "slotEnd": "2027-01-08T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BCS-009",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:15:00+05:00",
+    "slotEnd": "2027-01-08T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BCS-010",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:15:00+05:00",
+    "slotEnd": "2027-01-08T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BCS-011",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:15:00+05:00",
+    "slotEnd": "2027-01-08T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BCS-012",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:15:00+05:00",
+    "slotEnd": "2027-01-08T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BCS-013",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:15:00+05:00",
+    "slotEnd": "2027-01-08T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BCS-014",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:15:00+05:00",
+    "slotEnd": "2027-01-08T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BSE-001",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:15:00+05:00",
+    "slotEnd": "2027-01-08T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BSE-002",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:15:00+05:00",
+    "slotEnd": "2027-01-08T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BSE-003",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:15:00+05:00",
+    "slotEnd": "2027-01-08T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BSE-004",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:15:00+05:00",
+    "slotEnd": "2027-01-08T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BSE-005",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:15:00+05:00",
+    "slotEnd": "2027-01-08T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BSE-006",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:15:00+05:00",
+    "slotEnd": "2027-01-08T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BSE-007",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:15:00+05:00",
+    "slotEnd": "2027-01-08T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BSE-008",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:15:00+05:00",
+    "slotEnd": "2027-01-08T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BSE-009",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:15:00+05:00",
+    "slotEnd": "2027-01-08T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BSE-010",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:15:00+05:00",
+    "slotEnd": "2027-01-08T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BSE-011",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:15:00+05:00",
+    "slotEnd": "2027-01-08T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BSE-012",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:15:00+05:00",
+    "slotEnd": "2027-01-08T09:30:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BSE-013",
+    "semester": 2,
+    "slotStart": "2027-01-08T09:15:00+05:00",
+    "slotEnd": "2027-01-08T09:30:00+05:00"
+  }
+]

@@ -1,0 +1,464 @@
+[
+  {
+    "rollNumber": "FA24-BSE-001",
+    "courseCode": "CSC363",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BAI-001",
+    "courseCode": "CSC363",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BAI-002",
+    "courseCode": "CSC361",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BAI-002",
+    "courseCode": "CSC362",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BAI-002",
+    "courseCode": "CSC364",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BAI-002",
+    "courseCode": "CSC365",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BAI-002",
+    "courseCode": "CSC366",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BAI-002",
+    "courseCode": "CSC367",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BCS-001",
+    "courseCode": "CSC361",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BCS-001",
+    "courseCode": "CSC362",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA24-BCS-002",
+    "courseCode": "CSC361",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BAI-001",
+    "courseCode": "MTH102",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BAI-001",
+    "courseCode": "CSC102",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BAI-001",
+    "courseCode": "HUM101",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BAI-002",
+    "courseCode": "CSC103",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BAI-002",
+    "courseCode": "HUM101",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BAI-002",
+    "courseCode": "PHY110",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BAI-004",
+    "courseCode": "PHY110",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BAI-004",
+    "courseCode": "MTH102",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BAI-004",
+    "courseCode": "ENG102",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BAI-010",
+    "courseCode": "MTH102",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BAI-010",
+    "courseCode": "ENG102",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BAI-010",
+    "courseCode": "PHY110",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BAI-011",
+    "courseCode": "MTH102",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BAI-011",
+    "courseCode": "PHY110",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BAI-011",
+    "courseCode": "HUM101",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BAI-013",
+    "courseCode": "ENG102",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BAI-013",
+    "courseCode": "PHY110",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BAI-013",
+    "courseCode": "CSC102",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BCS-007",
+    "courseCode": "CSC103",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BCS-007",
+    "courseCode": "MTH102",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BCS-007",
+    "courseCode": "PHY110",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BCS-010",
+    "courseCode": "ENG102",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BCS-010",
+    "courseCode": "CSC102",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BCS-010",
+    "courseCode": "HUM101",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BSE-001",
+    "courseCode": "PHY110",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BSE-001",
+    "courseCode": "ENG102",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BSE-001",
+    "courseCode": "CSC103",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BSE-003",
+    "courseCode": "CSC102",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BSE-003",
+    "courseCode": "MTH102",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BSE-003",
+    "courseCode": "ENG102",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BSE-005",
+    "courseCode": "ENG102",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BSE-005",
+    "courseCode": "CSC102",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BSE-005",
+    "courseCode": "CSC103",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BSE-006",
+    "courseCode": "PHY110",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BSE-006",
+    "courseCode": "HUM101",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BSE-006",
+    "courseCode": "CSC102",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BSE-007",
+    "courseCode": "CSC102",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BSE-007",
+    "courseCode": "ENG102",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA26-BSE-007",
+    "courseCode": "PHY110",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BAI-002",
+    "courseCode": "CSC241",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BAI-002",
+    "courseCode": "HUM241",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BAI-002",
+    "courseCode": "MTH241",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BAI-008",
+    "courseCode": "CSC245",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BAI-008",
+    "courseCode": "CSC247",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BAI-008",
+    "courseCode": "CSC241",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BAI-012",
+    "courseCode": "CSC243",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BAI-012",
+    "courseCode": "CSC241",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BAI-012",
+    "courseCode": "CSC245",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BAI-014",
+    "courseCode": "HUM241",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BAI-014",
+    "courseCode": "CSC241",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BAI-014",
+    "courseCode": "CSC243",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BCS-010",
+    "courseCode": "CSC241",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BCS-010",
+    "courseCode": "HUM241",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BCS-010",
+    "courseCode": "CSC245",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BCS-017",
+    "courseCode": "CSC241",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BCS-017",
+    "courseCode": "CSC245",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BCS-017",
+    "courseCode": "HUM241",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BCS-020",
+    "courseCode": "HUM241",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BCS-020",
+    "courseCode": "CSC243",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BCS-020",
+    "courseCode": "CSC247",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BSE-001",
+    "courseCode": "CSC243",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BSE-001",
+    "courseCode": "CSC245",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BSE-001",
+    "courseCode": "CSC247",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BSE-019",
+    "courseCode": "CSC247",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BSE-019",
+    "courseCode": "CSC245",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  },
+  {
+    "rollNumber": "FA25-BSE-019",
+    "courseCode": "CSC243",
+    "status": "registered",
+    "createdAt": "2027-01-06T10:05:00+05:00"
+  }
+]

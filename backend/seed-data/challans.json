@@ -1,0 +1,2002 @@
+[
+  {
+    "challanNumber": "CH-2027S-00001",
+    "rollNumber": "FA26-BAI-001",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-23T11:33:00+05:00",
+    "verificationCode": "MGWTEUWL"
+  },
+  {
+    "challanNumber": "CH-2027S-00002",
+    "rollNumber": "FA26-BAI-002",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-16T19:20:00+05:00",
+    "verificationCode": "A4S4ADGR"
+  },
+  {
+    "challanNumber": "CH-2027S-00003",
+    "rollNumber": "FA26-BAI-003",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-18T04:11:00+05:00",
+    "verificationCode": "GYW7C3WP"
+  },
+  {
+    "challanNumber": "CH-2027S-00004",
+    "rollNumber": "FA26-BAI-004",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-25T01:43:00+05:00",
+    "verificationCode": "HZS2UYD5"
+  },
+  {
+    "challanNumber": "CH-2027S-00005",
+    "rollNumber": "FA26-BAI-005",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00006",
+    "rollNumber": "FA26-BAI-006",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-22T21:31:00+05:00",
+    "verificationCode": "UHV4WBXN"
+  },
+  {
+    "challanNumber": "CH-2027S-00007",
+    "rollNumber": "FA26-BAI-007",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-31T19:07:00+05:00",
+    "verificationCode": "HLHHCJYV"
+  },
+  {
+    "challanNumber": "CH-2027S-00008",
+    "rollNumber": "FA26-BAI-008",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-28T12:44:00+05:00",
+    "verificationCode": "JY422R4Q"
+  },
+  {
+    "challanNumber": "CH-2027S-00009",
+    "rollNumber": "FA26-BAI-009",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00010",
+    "rollNumber": "FA26-BAI-010",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-16T00:31:00+05:00",
+    "verificationCode": "3SKQBBT8"
+  },
+  {
+    "challanNumber": "CH-2027S-00011",
+    "rollNumber": "FA26-BAI-011",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-22T12:53:00+05:00",
+    "verificationCode": "JFMCSXWD"
+  },
+  {
+    "challanNumber": "CH-2027S-00012",
+    "rollNumber": "FA26-BAI-012",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-15T15:13:00+05:00",
+    "verificationCode": "R8DQK3ZQ"
+  },
+  {
+    "challanNumber": "CH-2027S-00013",
+    "rollNumber": "FA26-BAI-013",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-21T15:36:00+05:00",
+    "verificationCode": "XNZY778V"
+  },
+  {
+    "challanNumber": "CH-2027S-00014",
+    "rollNumber": "FA26-BCS-001",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-19T15:37:00+05:00",
+    "verificationCode": "L4K9AY4C"
+  },
+  {
+    "challanNumber": "CH-2027S-00015",
+    "rollNumber": "FA26-BCS-002",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-17T06:59:00+05:00",
+    "verificationCode": "VZSJGBPV"
+  },
+  {
+    "challanNumber": "CH-2027S-00016",
+    "rollNumber": "FA26-BCS-003",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-24T07:46:00+05:00",
+    "verificationCode": "2LGFK2XS"
+  },
+  {
+    "challanNumber": "CH-2027S-00017",
+    "rollNumber": "FA26-BCS-004",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2027-01-01T03:40:00+05:00",
+    "verificationCode": "NLUUUYJ2"
+  },
+  {
+    "challanNumber": "CH-2027S-00018",
+    "rollNumber": "FA26-BCS-005",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2027-01-01T08:57:00+05:00",
+    "verificationCode": "A85YLBMW"
+  },
+  {
+    "challanNumber": "CH-2027S-00019",
+    "rollNumber": "FA26-BCS-006",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-19T02:31:00+05:00",
+    "verificationCode": "BHAZEZVP"
+  },
+  {
+    "challanNumber": "CH-2027S-00020",
+    "rollNumber": "FA26-BCS-007",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-29T00:24:00+05:00",
+    "verificationCode": "RJGW9GE2"
+  },
+  {
+    "challanNumber": "CH-2027S-00021",
+    "rollNumber": "FA26-BCS-008",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-22T05:39:00+05:00",
+    "verificationCode": "HY89HRY7"
+  },
+  {
+    "challanNumber": "CH-2027S-00022",
+    "rollNumber": "FA26-BCS-009",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00023",
+    "rollNumber": "FA26-BCS-010",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-16T22:42:00+05:00",
+    "verificationCode": "F9VSQLW5"
+  },
+  {
+    "challanNumber": "CH-2027S-00024",
+    "rollNumber": "FA26-BCS-011",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-22T22:09:00+05:00",
+    "verificationCode": "W93WMN7Q"
+  },
+  {
+    "challanNumber": "CH-2027S-00025",
+    "rollNumber": "FA26-BCS-012",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00026",
+    "rollNumber": "FA26-BCS-013",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00027",
+    "rollNumber": "FA26-BCS-014",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00028",
+    "rollNumber": "FA26-BSE-001",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2027-01-03T07:10:00+05:00",
+    "verificationCode": "2PK6J5TX"
+  },
+  {
+    "challanNumber": "CH-2027S-00029",
+    "rollNumber": "FA26-BSE-002",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00030",
+    "rollNumber": "FA26-BSE-003",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2027-01-03T12:23:00+05:00",
+    "verificationCode": "6SKTQXKH"
+  },
+  {
+    "challanNumber": "CH-2027S-00031",
+    "rollNumber": "FA26-BSE-004",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-28T10:41:00+05:00",
+    "verificationCode": "733BX4XG"
+  },
+  {
+    "challanNumber": "CH-2027S-00032",
+    "rollNumber": "FA26-BSE-005",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-26T15:09:00+05:00",
+    "verificationCode": "P5YXD3MA"
+  },
+  {
+    "challanNumber": "CH-2027S-00033",
+    "rollNumber": "FA26-BSE-006",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-31T08:13:00+05:00",
+    "verificationCode": "SJX488XA"
+  },
+  {
+    "challanNumber": "CH-2027S-00034",
+    "rollNumber": "FA26-BSE-007",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-20T09:04:00+05:00",
+    "verificationCode": "HTWBP7TZ"
+  },
+  {
+    "challanNumber": "CH-2027S-00035",
+    "rollNumber": "FA26-BSE-008",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-31T03:09:00+05:00",
+    "verificationCode": "NAGKXQ7P"
+  },
+  {
+    "challanNumber": "CH-2027S-00036",
+    "rollNumber": "FA26-BSE-009",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-19T06:16:00+05:00",
+    "verificationCode": "VF4JGBT4"
+  },
+  {
+    "challanNumber": "CH-2027S-00037",
+    "rollNumber": "FA26-BSE-010",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-27T21:30:00+05:00",
+    "verificationCode": "Q8XXYW8S"
+  },
+  {
+    "challanNumber": "CH-2027S-00038",
+    "rollNumber": "FA26-BSE-011",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-22T19:36:00+05:00",
+    "verificationCode": "SC9JB8ZS"
+  },
+  {
+    "challanNumber": "CH-2027S-00039",
+    "rollNumber": "FA26-BSE-012",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00040",
+    "rollNumber": "FA26-BSE-013",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-23T17:43:00+05:00",
+    "verificationCode": "T3VPD4EV"
+  },
+  {
+    "challanNumber": "CH-2027S-00041",
+    "rollNumber": "FA25-BAI-001",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "rejected",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00042",
+    "rollNumber": "FA25-BAI-002",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2027-01-03T18:52:00+05:00",
+    "verificationCode": "W9WXZMEM"
+  },
+  {
+    "challanNumber": "CH-2027S-00043",
+    "rollNumber": "FA25-BAI-003",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00044",
+    "rollNumber": "FA25-BAI-004",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "rejected",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00045",
+    "rollNumber": "FA25-BAI-005",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "rejected",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00046",
+    "rollNumber": "FA25-BAI-006",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2027-01-04T03:12:00+05:00",
+    "verificationCode": "2GPB7RP5"
+  },
+  {
+    "challanNumber": "CH-2027S-00047",
+    "rollNumber": "FA25-BAI-007",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-27T08:34:00+05:00",
+    "verificationCode": "JPT9JWZ3"
+  },
+  {
+    "challanNumber": "CH-2027S-00048",
+    "rollNumber": "FA25-BAI-008",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-31T21:34:00+05:00",
+    "verificationCode": "NKKKJDCT"
+  },
+  {
+    "challanNumber": "CH-2027S-00049",
+    "rollNumber": "FA25-BAI-009",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00050",
+    "rollNumber": "FA25-BAI-010",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00051",
+    "rollNumber": "FA25-BAI-011",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-21T11:07:00+05:00",
+    "verificationCode": "YJ7LMDMK"
+  },
+  {
+    "challanNumber": "CH-2027S-00052",
+    "rollNumber": "FA25-BAI-012",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-29T13:07:00+05:00",
+    "verificationCode": "9BVQZF74"
+  },
+  {
+    "challanNumber": "CH-2027S-00053",
+    "rollNumber": "FA25-BAI-013",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-22T18:13:00+05:00",
+    "verificationCode": "KC8ADGYS"
+  },
+  {
+    "challanNumber": "CH-2027S-00054",
+    "rollNumber": "FA25-BAI-014",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-16T00:20:00+05:00",
+    "verificationCode": "LNF55NLR"
+  },
+  {
+    "challanNumber": "CH-2027S-00055",
+    "rollNumber": "FA25-BAI-015",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-26T15:05:00+05:00",
+    "verificationCode": "PZL557ZP"
+  },
+  {
+    "challanNumber": "CH-2027S-00056",
+    "rollNumber": "FA25-BAI-016",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "rejected",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00057",
+    "rollNumber": "FA25-BAI-017",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-25T09:33:00+05:00",
+    "verificationCode": "8FPNHFYL"
+  },
+  {
+    "challanNumber": "CH-2027S-00058",
+    "rollNumber": "FA25-BAI-018",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-20T00:10:00+05:00",
+    "verificationCode": "5N5BKTUZ"
+  },
+  {
+    "challanNumber": "CH-2027S-00059",
+    "rollNumber": "FA25-BAI-019",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-26T05:16:00+05:00",
+    "verificationCode": "7TY9JGKQ"
+  },
+  {
+    "challanNumber": "CH-2027S-00060",
+    "rollNumber": "FA25-BCS-001",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-23T13:03:00+05:00",
+    "verificationCode": "72DWSF77"
+  },
+  {
+    "challanNumber": "CH-2027S-00061",
+    "rollNumber": "FA25-BCS-002",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00062",
+    "rollNumber": "FA25-BCS-003",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2027-01-03T04:04:00+05:00",
+    "verificationCode": "GTUCFCE6"
+  },
+  {
+    "challanNumber": "CH-2027S-00063",
+    "rollNumber": "FA25-BCS-004",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-24T03:56:00+05:00",
+    "verificationCode": "78BKWJBG"
+  },
+  {
+    "challanNumber": "CH-2027S-00064",
+    "rollNumber": "FA25-BCS-005",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-19T04:50:00+05:00",
+    "verificationCode": "SBCEHXKV"
+  },
+  {
+    "challanNumber": "CH-2027S-00065",
+    "rollNumber": "FA25-BCS-006",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00066",
+    "rollNumber": "FA25-BCS-007",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-31T16:33:00+05:00",
+    "verificationCode": "7R3RW4C9"
+  },
+  {
+    "challanNumber": "CH-2027S-00067",
+    "rollNumber": "FA25-BCS-008",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-19T13:38:00+05:00",
+    "verificationCode": "6NH828B9"
+  },
+  {
+    "challanNumber": "CH-2027S-00068",
+    "rollNumber": "FA25-BCS-009",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00069",
+    "rollNumber": "FA25-BCS-010",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-16T03:35:00+05:00",
+    "verificationCode": "7JURWT5B"
+  },
+  {
+    "challanNumber": "CH-2027S-00070",
+    "rollNumber": "FA25-BCS-011",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2027-01-04T03:52:00+05:00",
+    "verificationCode": "LHZPEL73"
+  },
+  {
+    "challanNumber": "CH-2027S-00071",
+    "rollNumber": "FA25-BCS-012",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00072",
+    "rollNumber": "FA25-BCS-013",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00073",
+    "rollNumber": "FA25-BCS-014",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00074",
+    "rollNumber": "FA25-BCS-015",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-15T12:09:00+05:00",
+    "verificationCode": "RNDSLTZF"
+  },
+  {
+    "challanNumber": "CH-2027S-00075",
+    "rollNumber": "FA25-BCS-016",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-16T04:50:00+05:00",
+    "verificationCode": "PH6CY7CN"
+  },
+  {
+    "challanNumber": "CH-2027S-00076",
+    "rollNumber": "FA25-BCS-017",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-26T07:56:00+05:00",
+    "verificationCode": "DUFLETPA"
+  },
+  {
+    "challanNumber": "CH-2027S-00077",
+    "rollNumber": "FA25-BCS-018",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-30T01:59:00+05:00",
+    "verificationCode": "C8SELR9D"
+  },
+  {
+    "challanNumber": "CH-2027S-00078",
+    "rollNumber": "FA25-BCS-019",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-20T13:40:00+05:00",
+    "verificationCode": "37FRCA42"
+  },
+  {
+    "challanNumber": "CH-2027S-00079",
+    "rollNumber": "FA25-BCS-020",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-25T09:55:00+05:00",
+    "verificationCode": "MLRLNX3T"
+  },
+  {
+    "challanNumber": "CH-2027S-00080",
+    "rollNumber": "FA25-BCS-021",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "rejected",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00081",
+    "rollNumber": "FA25-BCS-022",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-26T00:39:00+05:00",
+    "verificationCode": "FBYEJR8K"
+  },
+  {
+    "challanNumber": "CH-2027S-00082",
+    "rollNumber": "FA25-BSE-001",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-22T17:04:00+05:00",
+    "verificationCode": "M9HJA2F9"
+  },
+  {
+    "challanNumber": "CH-2027S-00083",
+    "rollNumber": "FA25-BSE-002",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-30T15:21:00+05:00",
+    "verificationCode": "XYFBSRH2"
+  },
+  {
+    "challanNumber": "CH-2027S-00084",
+    "rollNumber": "FA25-BSE-003",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00085",
+    "rollNumber": "FA25-BSE-004",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00086",
+    "rollNumber": "FA25-BSE-005",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-28T11:42:00+05:00",
+    "verificationCode": "MVABXM7G"
+  },
+  {
+    "challanNumber": "CH-2027S-00087",
+    "rollNumber": "FA25-BSE-006",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-26T02:28:00+05:00",
+    "verificationCode": "L8HEJAVK"
+  },
+  {
+    "challanNumber": "CH-2027S-00088",
+    "rollNumber": "FA25-BSE-007",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-21T02:39:00+05:00",
+    "verificationCode": "B6UK2A6H"
+  },
+  {
+    "challanNumber": "CH-2027S-00089",
+    "rollNumber": "FA25-BSE-008",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2027-01-03T07:21:00+05:00",
+    "verificationCode": "W6E2T66V"
+  },
+  {
+    "challanNumber": "CH-2027S-00090",
+    "rollNumber": "FA25-BSE-009",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2027-01-01T04:56:00+05:00",
+    "verificationCode": "48UWLGBP"
+  },
+  {
+    "challanNumber": "CH-2027S-00091",
+    "rollNumber": "FA25-BSE-010",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-31T06:46:00+05:00",
+    "verificationCode": "U3QWLGQ2"
+  },
+  {
+    "challanNumber": "CH-2027S-00092",
+    "rollNumber": "FA25-BSE-011",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-23T00:05:00+05:00",
+    "verificationCode": "3PV2SY6R"
+  },
+  {
+    "challanNumber": "CH-2027S-00093",
+    "rollNumber": "FA25-BSE-012",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-22T05:56:00+05:00",
+    "verificationCode": "CNVL5J62"
+  },
+  {
+    "challanNumber": "CH-2027S-00094",
+    "rollNumber": "FA25-BSE-013",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-30T20:52:00+05:00",
+    "verificationCode": "DVCXV4QU"
+  },
+  {
+    "challanNumber": "CH-2027S-00095",
+    "rollNumber": "FA25-BSE-014",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00096",
+    "rollNumber": "FA25-BSE-015",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00097",
+    "rollNumber": "FA25-BSE-016",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-23T08:14:00+05:00",
+    "verificationCode": "Y2QA452Z"
+  },
+  {
+    "challanNumber": "CH-2027S-00098",
+    "rollNumber": "FA25-BSE-017",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00099",
+    "rollNumber": "FA25-BSE-018",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00100",
+    "rollNumber": "FA25-BSE-019",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-23T23:23:00+05:00",
+    "verificationCode": "YBGRPM93"
+  },
+  {
+    "challanNumber": "CH-2027S-00101",
+    "rollNumber": "FA24-BAI-001",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-26T03:15:00+05:00",
+    "verificationCode": "L5NZBFGH"
+  },
+  {
+    "challanNumber": "CH-2027S-00102",
+    "rollNumber": "FA24-BAI-002",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-20T07:42:00+05:00",
+    "verificationCode": "3H7YG4RW"
+  },
+  {
+    "challanNumber": "CH-2027S-00103",
+    "rollNumber": "FA24-BAI-003",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-15T10:52:00+05:00",
+    "verificationCode": "GEXK74GG"
+  },
+  {
+    "challanNumber": "CH-2027S-00104",
+    "rollNumber": "FA24-BAI-004",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00105",
+    "rollNumber": "FA24-BAI-005",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2027-01-02T12:41:00+05:00",
+    "verificationCode": "9XMHFYRK"
+  },
+  {
+    "challanNumber": "CH-2027S-00106",
+    "rollNumber": "FA24-BAI-006",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2027-01-03T19:50:00+05:00",
+    "verificationCode": "G5JFB75E"
+  },
+  {
+    "challanNumber": "CH-2027S-00107",
+    "rollNumber": "FA24-BAI-007",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-16T18:30:00+05:00",
+    "verificationCode": "68YGD4M5"
+  },
+  {
+    "challanNumber": "CH-2027S-00108",
+    "rollNumber": "FA24-BAI-008",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-21T04:40:00+05:00",
+    "verificationCode": "R5GYLAKV"
+  },
+  {
+    "challanNumber": "CH-2027S-00109",
+    "rollNumber": "FA24-BAI-009",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2027-01-02T14:44:00+05:00",
+    "verificationCode": "5GQZE4FS"
+  },
+  {
+    "challanNumber": "CH-2027S-00110",
+    "rollNumber": "FA24-BAI-010",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2027-01-03T21:29:00+05:00",
+    "verificationCode": "VQM4SCS7"
+  },
+  {
+    "challanNumber": "CH-2027S-00111",
+    "rollNumber": "FA24-BAI-011",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2027-01-01T04:17:00+05:00",
+    "verificationCode": "SP6LYVSV"
+  },
+  {
+    "challanNumber": "CH-2027S-00112",
+    "rollNumber": "FA24-BAI-012",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-29T04:10:00+05:00",
+    "verificationCode": "RANXWHX3"
+  },
+  {
+    "challanNumber": "CH-2027S-00113",
+    "rollNumber": "FA24-BAI-013",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-29T07:22:00+05:00",
+    "verificationCode": "72GZ56W2"
+  },
+  {
+    "challanNumber": "CH-2027S-00114",
+    "rollNumber": "FA24-BAI-014",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2027-01-01T16:24:00+05:00",
+    "verificationCode": "Y2YS8AZ4"
+  },
+  {
+    "challanNumber": "CH-2027S-00115",
+    "rollNumber": "FA24-BAI-015",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-29T02:25:00+05:00",
+    "verificationCode": "BUDHX5S2"
+  },
+  {
+    "challanNumber": "CH-2027S-00116",
+    "rollNumber": "FA24-BAI-016",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2027-01-04T01:16:00+05:00",
+    "verificationCode": "SAPPDEQM"
+  },
+  {
+    "challanNumber": "CH-2027S-00117",
+    "rollNumber": "FA24-BAI-017",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-23T17:29:00+05:00",
+    "verificationCode": "7GDUJG4Q"
+  },
+  {
+    "challanNumber": "CH-2027S-00118",
+    "rollNumber": "FA24-BAI-018",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-16T21:29:00+05:00",
+    "verificationCode": "GE2CJ6BU"
+  },
+  {
+    "challanNumber": "CH-2027S-00119",
+    "rollNumber": "FA24-BAI-019",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-23T19:37:00+05:00",
+    "verificationCode": "6ND4VKTL"
+  },
+  {
+    "challanNumber": "CH-2027S-00120",
+    "rollNumber": "FA24-BAI-020",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-31T15:57:00+05:00",
+    "verificationCode": "DE7486KA"
+  },
+  {
+    "challanNumber": "CH-2027S-00121",
+    "rollNumber": "FA24-BAI-021",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2027-01-02T03:29:00+05:00",
+    "verificationCode": "GJ5NT7KP"
+  },
+  {
+    "challanNumber": "CH-2027S-00122",
+    "rollNumber": "FA24-BAI-022",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2027-01-01T17:40:00+05:00",
+    "verificationCode": "UBGN72EZ"
+  },
+  {
+    "challanNumber": "CH-2027S-00123",
+    "rollNumber": "FA24-BAI-023",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-17T01:47:00+05:00",
+    "verificationCode": "AZFTQNXS"
+  },
+  {
+    "challanNumber": "CH-2027S-00124",
+    "rollNumber": "FA24-BCS-001",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-17T11:41:00+05:00",
+    "verificationCode": "VHEQ7YJL"
+  },
+  {
+    "challanNumber": "CH-2027S-00125",
+    "rollNumber": "FA24-BCS-002",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-18T18:44:00+05:00",
+    "verificationCode": "NSH2S8ZN"
+  },
+  {
+    "challanNumber": "CH-2027S-00126",
+    "rollNumber": "FA24-BCS-003",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00127",
+    "rollNumber": "FA24-BCS-004",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-19T10:12:00+05:00",
+    "verificationCode": "Z8EJUDYQ"
+  },
+  {
+    "challanNumber": "CH-2027S-00128",
+    "rollNumber": "FA24-BCS-005",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-26T03:43:00+05:00",
+    "verificationCode": "CVKT73GP"
+  },
+  {
+    "challanNumber": "CH-2027S-00129",
+    "rollNumber": "FA24-BCS-006",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-21T06:08:00+05:00",
+    "verificationCode": "4E8WUVJD"
+  },
+  {
+    "challanNumber": "CH-2027S-00130",
+    "rollNumber": "FA24-BCS-007",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00131",
+    "rollNumber": "FA24-BCS-008",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-25T06:34:00+05:00",
+    "verificationCode": "FNNABWNB"
+  },
+  {
+    "challanNumber": "CH-2027S-00132",
+    "rollNumber": "FA24-BCS-009",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-22T14:53:00+05:00",
+    "verificationCode": "GS94XQCY"
+  },
+  {
+    "challanNumber": "CH-2027S-00133",
+    "rollNumber": "FA24-BCS-010",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00134",
+    "rollNumber": "FA24-BCS-011",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-26T13:51:00+05:00",
+    "verificationCode": "95DXZNSY"
+  },
+  {
+    "challanNumber": "CH-2027S-00135",
+    "rollNumber": "FA24-BCS-012",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00136",
+    "rollNumber": "FA24-BCS-013",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2027-01-01T17:46:00+05:00",
+    "verificationCode": "FB57DC8K"
+  },
+  {
+    "challanNumber": "CH-2027S-00137",
+    "rollNumber": "FA24-BCS-014",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00138",
+    "rollNumber": "FA24-BCS-015",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-18T02:41:00+05:00",
+    "verificationCode": "YHSHR5QP"
+  },
+  {
+    "challanNumber": "CH-2027S-00139",
+    "rollNumber": "FA24-BCS-016",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-20T05:32:00+05:00",
+    "verificationCode": "7AHC8YM3"
+  },
+  {
+    "challanNumber": "CH-2027S-00140",
+    "rollNumber": "FA24-BCS-017",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00141",
+    "rollNumber": "FA24-BCS-018",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00142",
+    "rollNumber": "FA24-BCS-019",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-19T21:38:00+05:00",
+    "verificationCode": "VMV5U555"
+  },
+  {
+    "challanNumber": "CH-2027S-00143",
+    "rollNumber": "FA24-BCS-020",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-24T09:33:00+05:00",
+    "verificationCode": "2ZP9SWRX"
+  },
+  {
+    "challanNumber": "CH-2027S-00144",
+    "rollNumber": "FA24-BCS-021",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2027-01-03T20:22:00+05:00",
+    "verificationCode": "NTMF7MQQ"
+  },
+  {
+    "challanNumber": "CH-2027S-00145",
+    "rollNumber": "FA24-BCS-022",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00146",
+    "rollNumber": "FA24-BCS-023",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-25T23:46:00+05:00",
+    "verificationCode": "7CTUFCT7"
+  },
+  {
+    "challanNumber": "CH-2027S-00147",
+    "rollNumber": "FA24-BCS-024",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2027-01-02T19:03:00+05:00",
+    "verificationCode": "E25W4FHT"
+  },
+  {
+    "challanNumber": "CH-2027S-00148",
+    "rollNumber": "FA24-BCS-025",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-16T15:07:00+05:00",
+    "verificationCode": "JRWWQSTA"
+  },
+  {
+    "challanNumber": "CH-2027S-00149",
+    "rollNumber": "FA24-BSE-001",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-30T20:07:00+05:00",
+    "verificationCode": "ULT8T7EJ"
+  },
+  {
+    "challanNumber": "CH-2027S-00150",
+    "rollNumber": "FA24-BSE-002",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-21T10:29:00+05:00",
+    "verificationCode": "3AM3FZ3A"
+  },
+  {
+    "challanNumber": "CH-2027S-00151",
+    "rollNumber": "FA24-BSE-003",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-15T09:14:00+05:00",
+    "verificationCode": "EDBCWJBB"
+  },
+  {
+    "challanNumber": "CH-2027S-00152",
+    "rollNumber": "FA24-BSE-004",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2027-01-01T21:10:00+05:00",
+    "verificationCode": "BG6DNK9N"
+  },
+  {
+    "challanNumber": "CH-2027S-00153",
+    "rollNumber": "FA24-BSE-005",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "rejected",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00154",
+    "rollNumber": "FA24-BSE-006",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-25T16:23:00+05:00",
+    "verificationCode": "CNCV86G4"
+  },
+  {
+    "challanNumber": "CH-2027S-00155",
+    "rollNumber": "FA24-BSE-007",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "rejected",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00156",
+    "rollNumber": "FA24-BSE-008",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-17T03:23:00+05:00",
+    "verificationCode": "GV3RYFFA"
+  },
+  {
+    "challanNumber": "CH-2027S-00157",
+    "rollNumber": "FA24-BSE-009",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-20T22:58:00+05:00",
+    "verificationCode": "RCDVAPAA"
+  },
+  {
+    "challanNumber": "CH-2027S-00158",
+    "rollNumber": "FA24-BSE-010",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-24T06:01:00+05:00",
+    "verificationCode": "N6F59GXY"
+  },
+  {
+    "challanNumber": "CH-2027S-00159",
+    "rollNumber": "FA24-BSE-011",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-28T20:04:00+05:00",
+    "verificationCode": "RCFJ46CF"
+  },
+  {
+    "challanNumber": "CH-2027S-00160",
+    "rollNumber": "FA24-BSE-012",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00161",
+    "rollNumber": "FA24-BSE-013",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00162",
+    "rollNumber": "FA24-BSE-014",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00163",
+    "rollNumber": "FA24-BSE-015",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-15T20:07:00+05:00",
+    "verificationCode": "X9MLPENN"
+  },
+  {
+    "challanNumber": "CH-2027S-00164",
+    "rollNumber": "FA24-BSE-016",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2027-01-03T11:36:00+05:00",
+    "verificationCode": "J9G4HZHJ"
+  },
+  {
+    "challanNumber": "CH-2027S-00165",
+    "rollNumber": "FA24-BSE-017",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00166",
+    "rollNumber": "FA24-BSE-018",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00167",
+    "rollNumber": "FA24-BSE-019",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-17T18:59:00+05:00",
+    "verificationCode": "U9B38XWS"
+  },
+  {
+    "challanNumber": "CH-2027S-00168",
+    "rollNumber": "FA24-BSE-020",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-22T12:31:00+05:00",
+    "verificationCode": "D53QXG39"
+  },
+  {
+    "challanNumber": "CH-2027S-00169",
+    "rollNumber": "FA24-BSE-021",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2027-01-03T11:03:00+05:00",
+    "verificationCode": "KW7NSFJT"
+  },
+  {
+    "challanNumber": "CH-2027S-00170",
+    "rollNumber": "FA24-BSE-022",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-30T22:21:00+05:00",
+    "verificationCode": "L2SQ43KL"
+  },
+  {
+    "challanNumber": "CH-2027S-00171",
+    "rollNumber": "FA23-BAI-001",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-30T08:59:00+05:00",
+    "verificationCode": "MAJVKKBU"
+  },
+  {
+    "challanNumber": "CH-2027S-00172",
+    "rollNumber": "FA23-BAI-002",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-19T02:05:00+05:00",
+    "verificationCode": "Q7BZC2DH"
+  },
+  {
+    "challanNumber": "CH-2027S-00173",
+    "rollNumber": "FA23-BAI-003",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-27T05:29:00+05:00",
+    "verificationCode": "6AVHWH7D"
+  },
+  {
+    "challanNumber": "CH-2027S-00174",
+    "rollNumber": "FA23-BAI-004",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00175",
+    "rollNumber": "FA23-BAI-005",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2027-01-01T10:26:00+05:00",
+    "verificationCode": "KXM2Z5N8"
+  },
+  {
+    "challanNumber": "CH-2027S-00176",
+    "rollNumber": "FA23-BAI-006",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2027-01-03T03:10:00+05:00",
+    "verificationCode": "J73CJG3G"
+  },
+  {
+    "challanNumber": "CH-2027S-00177",
+    "rollNumber": "FA23-BAI-007",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-19T16:58:00+05:00",
+    "verificationCode": "Y3D7CBLJ"
+  },
+  {
+    "challanNumber": "CH-2027S-00178",
+    "rollNumber": "FA23-BAI-008",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-24T13:57:00+05:00",
+    "verificationCode": "3XPSQJ9U"
+  },
+  {
+    "challanNumber": "CH-2027S-00179",
+    "rollNumber": "FA23-BAI-009",
+    "term": "Spring 2027",
+    "amount": 64000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00180",
+    "rollNumber": "FA23-BCS-001",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2027-01-04T04:43:00+05:00",
+    "verificationCode": "WWCENZHD"
+  },
+  {
+    "challanNumber": "CH-2027S-00181",
+    "rollNumber": "FA23-BCS-002",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2027-01-02T15:44:00+05:00",
+    "verificationCode": "D5N9E8EH"
+  },
+  {
+    "challanNumber": "CH-2027S-00182",
+    "rollNumber": "FA23-BCS-003",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2027-01-03T22:20:00+05:00",
+    "verificationCode": "TQRZE4XZ"
+  },
+  {
+    "challanNumber": "CH-2027S-00183",
+    "rollNumber": "FA23-BCS-004",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2027-01-04T01:29:00+05:00",
+    "verificationCode": "4BGWSPG2"
+  },
+  {
+    "challanNumber": "CH-2027S-00184",
+    "rollNumber": "FA23-BCS-005",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-19T19:11:00+05:00",
+    "verificationCode": "BKMYALGY"
+  },
+  {
+    "challanNumber": "CH-2027S-00185",
+    "rollNumber": "FA23-BCS-006",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00186",
+    "rollNumber": "FA23-BCS-007",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-31T17:06:00+05:00",
+    "verificationCode": "HFTJSHPU"
+  },
+  {
+    "challanNumber": "CH-2027S-00187",
+    "rollNumber": "FA23-BCS-008",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-15T18:36:00+05:00",
+    "verificationCode": "JP3EQZJH"
+  },
+  {
+    "challanNumber": "CH-2027S-00188",
+    "rollNumber": "FA23-BCS-009",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00189",
+    "rollNumber": "FA23-BCS-010",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-19T08:33:00+05:00",
+    "verificationCode": "P2P9793C"
+  },
+  {
+    "challanNumber": "CH-2027S-00190",
+    "rollNumber": "FA23-BCS-011",
+    "term": "Spring 2027",
+    "amount": 58000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-15T15:31:00+05:00",
+    "verificationCode": "ZVLU2WUK"
+  },
+  {
+    "challanNumber": "CH-2027S-00191",
+    "rollNumber": "FA23-BSE-001",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2027-01-01T14:02:00+05:00",
+    "verificationCode": "65TEL9VS"
+  },
+  {
+    "challanNumber": "CH-2027S-00192",
+    "rollNumber": "FA23-BSE-002",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-25T11:48:00+05:00",
+    "verificationCode": "33CT7FQQ"
+  },
+  {
+    "challanNumber": "CH-2027S-00193",
+    "rollNumber": "FA23-BSE-003",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-16T13:05:00+05:00",
+    "verificationCode": "ZXBU3Z7A"
+  },
+  {
+    "challanNumber": "CH-2027S-00194",
+    "rollNumber": "FA23-BSE-004",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-16T11:15:00+05:00",
+    "verificationCode": "X5SQQP7L"
+  },
+  {
+    "challanNumber": "CH-2027S-00195",
+    "rollNumber": "FA23-BSE-005",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2027-01-03T14:02:00+05:00",
+    "verificationCode": "87GA3USU"
+  },
+  {
+    "challanNumber": "CH-2027S-00196",
+    "rollNumber": "FA23-BSE-006",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-28T23:30:00+05:00",
+    "verificationCode": "VCR7MBW4"
+  },
+  {
+    "challanNumber": "CH-2027S-00197",
+    "rollNumber": "FA23-BSE-007",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2027-01-03T00:31:00+05:00",
+    "verificationCode": "J42A8X22"
+  },
+  {
+    "challanNumber": "CH-2027S-00198",
+    "rollNumber": "FA23-BSE-008",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-24T16:23:00+05:00",
+    "verificationCode": "VD9MCR5L"
+  },
+  {
+    "challanNumber": "CH-2027S-00199",
+    "rollNumber": "FA23-BSE-009",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "generated",
+    "paidAt": "",
+    "verificationCode": ""
+  },
+  {
+    "challanNumber": "CH-2027S-00200",
+    "rollNumber": "FA23-BSE-010",
+    "term": "Spring 2027",
+    "amount": 60000,
+    "dueDate": "2027-01-10",
+    "status": "paid",
+    "paidAt": "2026-12-29T14:53:00+05:00",
+    "verificationCode": "64XR9FHA"
+  }
+]

@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>University Chaos Portal</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;600&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0A0F1F;--card:#121A33;--line:#ffffff18;--text:#E8ECF8;--mute:#8F9BBF;--jade:#19C39C;--saf:#FFB020;--red:#FF5C6C}
+:root.light{--bg:#F6F4EE;--card:#fff;--line:#0f153020;--text:#0F1530;--mute:#596387}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0,#19c39c22,transparent 40%),var(--bg);color:var(--text);font:15px Inter,sans-serif;min-height:100vh}
+h1,h2,h3,.big{font-family:'Space Grotesk',sans-serif;margin:0 0 10px}.mono{font-family:'JetBrains Mono',monospace}.big{font-size:32px}
+header{display:flex;gap:6px;flex-wrap:wrap;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}header b{margin-right:auto}
+main{max-width:1000px;margin:auto;padding:20px 16px}.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:14px}.grid .card{margin:0}
+button,input,select{font:inherit;border-radius:10px;border:1px solid var(--line);padding:9px 14px;background:var(--card);color:var(--text)}
+button{cursor:pointer;font-weight:600}button:disabled{opacity:.45;cursor:default}.go{background:var(--jade);color:#04231c}.on{border-color:var(--jade);color:var(--jade)}
+input{width:100%;margin-bottom:10px}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:space-between}.mute{color:var(--mute)}
+.seats{display:flex;flex-wrap:wrap;gap:3px;margin:10px 0}.seats i{width:11px;height:11px;border-radius:3px;background:var(--jade);box-shadow:0 0 5px var(--jade)}.seats i.x{background:var(--line);box-shadow:none}.seats i.me{background:var(--saf)}
+.ticket{border-top:5px solid var(--jade);-webkit-mask:radial-gradient(circle 12px at 0 62%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 12px at 100% 62%,#0000 98%,#000) right/51% 100% no-repeat}
+.tear{border-top:2px dashed var(--line);margin:14px 0}.bars{height:36px;background:repeating-linear-gradient(90deg,var(--text) 0 2px,#0000 2px 5px,var(--text) 5px 9px,#0000 9px 11px)}
+.stamp{display:inline-block;border:4px double;border-radius:10px;padding:8px 18px;transform:rotate(-7deg);animation:hit .4s;font:700 26px 'Space Grotesk'}@keyframes hit{from{scale:2.5;opacity:0}}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse}td,th{padding:8px;text-align:left;border-bottom:1px solid var(--line)}
+#toast{position:fixed;bottom:16px;right:16px;left:16px;margin:auto;max-width:420px;background:var(--card);border:1px solid var(--saf);border-radius:12px;padding:12px}#toast:empty{display:none}
+nav{display:flex;gap:6px}main>*{animation:rise .35s}@keyframes rise{from{opacity:0;transform:translateY(8px)}}.seats i{animation:rise .5s backwards}.seats i:nth-child(3n){animation-delay:.12s}.seats i:nth-child(3n+1){animation-delay:.24s}.seats i.me{animation:pulse 1.2s infinite alternate}@keyframes pulse{to{transform:scale(1.4)}}.sk{animation:fade .8s infinite alternate}@keyframes fade{to{opacity:.4}}button:not(:disabled):hover{transform:translateY(-1px)}
+@media(min-width:800px){header{position:fixed;top:0;bottom:0;left:0;width:210px;flex-direction:column;flex-wrap:nowrap;align-items:stretch;overflow:auto;border-right:1px solid var(--line)}header b{margin:0 0 14px}nav{flex-direction:column}main{margin-left:max(210px,calc(50% - 500px))}}
+@media(max-width:799px){nav{position:fixed;bottom:0;left:0;right:0;overflow-x:auto;background:var(--card);padding:8px;z-index:5}nav button{white-space:nowrap}main{padding-bottom:90px}#toast{bottom:76px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}@media print{header,button{display:none}main{margin:0}}
+</style>
+</head>
+<body>
+<div id="root"><p style="padding:20px">Loading… (an internet connection is needed for React)</p></div>
+<div id="toast" role="status"></div>
+<script src="https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/htm@3.1.1/dist/htm.js"></script>
+<script>
+const {useState,useEffect}=React, html=htm.bind(React.createElement);
+let tt;
+const toast=m=>{const t=document.getElementById('toast');t.textContent=m;clearTimeout(tt);tt=setTimeout(()=>t.textContent='',4500)};
+const logoutLocal=()=>{localStorage.removeItem('token');location.hash='';location.reload()};
+async function api(path,method='GET',body,raw){
+  const token=localStorage.getItem('token');
+  let r;
+  try{r=await fetch('/api'+path,{method,headers:{'Content-Type':'application/json',...(token&&{Authorization:'Bearer '+token})},body:body&&JSON.stringify(body)})}
+  catch{throw new Error('Cannot reach the server. Check that it is running.')}
+  if(raw&&r.ok)return r.blob();
+  const d=await r.json().catch(()=>({}));
+  if(r.status===401&&token&&path!=='/auth/login')logoutLocal();
+  if(!r.ok)throw new Error(d.error?.message||'Request failed');
+  return d;
+}
+// run an action once, show the server's message, then refresh
+function useAct(reload){const [busy,set]=useState(false);return [busy,async(fn)=>{set(true);try{const d=await fn();if(d?.message)toast(d.message)}catch(e){toast(e.message)}finally{await reload?.();set(false)}}]}
+// loading, error + retry, success
+function Load({path,children}){
+  const [s,set]=useState({});
+  const load=()=>api(path).then(d=>set({d}),e=>set({e:e.message}));
+  useEffect(()=>{set({});load()},[path]);
+  if(s.e)return html`<div class="card">${s.e} <button onClick=${load}>Retry</button></div>`;
+  return s.d?children(s.d,load):html`<div class="card mute sk">Loading…</div>`;
+}
+const day=d=>d?new Date(d).toLocaleString():'';
+const Table=({head,rows})=>rows.length?html`<div class="card scroll"><table><thead><tr>${head.map(h=>html`<th key=${h}>${h}</th>`)}</tr></thead><tbody>${rows.map((r,i)=>html`<tr key=${i}>${r.map((c,j)=>html`<td key=${j}>${c}</td>`)}</tr>`)}</tbody></table></div>`:html`<div class="card mute">Nothing here yet.</div>`;
+
+function Login(){
+  const [id,setId]=useState(''),[pw,setPw]=useState(''),[busy,act]=useAct();
+  const go=e=>{e.preventDefault();act(async()=>{const d=await api('/auth/login','POST',{identifier:id,password:pw});localStorage.setItem('token',d.token);location.hash='';location.reload()})};
+  return html`<div style=${{maxWidth:380,margin:'6vh auto'}}><h1>Now boarding: your semester</h1>
+  <form class="card" onSubmit=${go}><input placeholder="Roll number or email" value=${id} onInput=${e=>setId(e.target.value)}/><input type="password" placeholder="Password" value=${pw} onInput=${e=>setPw(e.target.value)}/>
+  <button class="go" disabled=${busy}>Log in</button></form>
+  <p class="mute">Demo accounts</p><div class="row">${[['FA24-BCS-001','Paid'],['FA24-BCS-003','Unpaid'],['FA25-BCS-001','Window closed'],['ADMIN-001','Admin'],['TCH-001','Teacher']].map(([u,l])=>html`<button key=${u} onClick=${()=>{setId(u);setPw(u[0]==='A'?'Admin@123':u[0]==='T'?'Teacher@123':'Student@123')}}>${l}</button>`)}</div></div>`;
+}
+function Verify(){
+  const [n,setN]=useState(''),[c,setC]=useState(''),[r,setR]=useState(),[busy,act]=useAct();
+  const go=e=>{e.preventDefault();setR();act(async()=>setR(await api(`/fees/verify/${encodeURIComponent(n.trim()||'-')}?code=${encodeURIComponent(c.trim())}`)))};
+  const col=r&&(r.result==='GENUINE_PAID'?'var(--jade)':r.result==='UNPAID'?'var(--saf)':'var(--red)');
+  return html`<h1>Verify a challan</h1><form class="card" onSubmit=${go}><input class="mono" placeholder="Challan number" value=${n} onInput=${e=>setN(e.target.value)}/><input class="mono" placeholder="Verification code" value=${c} onInput=${e=>setC(e.target.value)}/><button class="go" disabled=${busy}>${busy?'Scanning…':'Verify'}</button></form>
+  ${r&&html`<div class="card"><div class="stamp" style=${{color:col}}>${r.result.replace('_',' ')}</div><p>${r.message}</p>${r.challan&&html`<p class="mono">${r.challan.student} · ${r.challan.rollNumber} · Rs ${r.challan.amount}<br/>Paid ${day(r.challan.paidAt)}</p>`}</div>`}`;
+}
+const Fee=()=>html`<${Load} path="/fees/my-challan">${(d,reload)=>html`<${Ticket} c=${d.challan} reload=${reload}/>`}<//>`;
+function Ticket({c,reload}){
+  const [busy,act]=useAct(reload);
+  return html`<div class="card ticket"><div class="row"><h2>Fee boarding pass</h2><span class="stamp" style=${{color:c.status==='paid'?'var(--jade)':c.status==='rejected'?'var(--red)':'var(--saf)'}}>${c.status==='generated'?'UNPAID':c.status.toUpperCase()}</span></div>
+  <div class="big">Rs ${c.amount.toLocaleString()}</div><p class="mono">${c.challanNumber}<br/>${c.term} · due ${c.dueDate}</p><div class="tear"></div>
+  ${c.status==='paid'?html`<p>Verification code <b class="mono">${c.verificationCode}</b></p><div class="bars"></div><button onClick=${()=>print()}>Print</button>`:c.status==='generated'&&html`<button class="go" disabled=${busy} onClick=${()=>act(()=>api('/fees/pay/'+c.id,'POST'))}>${busy?'Processing…':'Pay now (simulated)'}</button>`}</div>`;
+}
+function Courses(){
+  const [q,setQ]=useState('');
+  return html`<h1>Course registration</h1><input placeholder="Search code or title" value=${q} onInput=${e=>setQ(e.target.value)}/><${Load} path=${'/courses?limit=100&q='+encodeURIComponent(q)}>${(d,reload)=>html`<${CourseList} d=${d} reload=${reload}/>`}<//>`;
+}
+function CourseList({d,reload}){
+  const [busy,act]=useAct(reload);
+  return html`<div class="card row"><b style=${{color:d.windowOpen?'var(--jade)':'var(--red)'}}>${d.windowOpen?'Gate open':'Gate closed'}</b><span>${d.credits} / ${d.maxCredits} credit hours</span>${d.slot.slot&&html`<span class="mute">Your slot: ${day(d.slot.slot.slotStart)}</span>`}</div>
+  <div class="grid">${d.items.map(c=>html`<div class="card" key=${c.id}><h3>${c.code}</h3><div>${c.title}</div><div class="mute">${c.creditHours} credit hours · ${c.seatsLeft} of ${c.totalSeats} seats left</div>
+  <div class="seats" aria-hidden="true">${Array.from({length:Math.min(c.totalSeats,80)},(_,i)=>html`<i key=${i} class=${c.myStatus==='registered'&&i===0?'me':i<Math.round(c.enrolledCount*Math.min(c.totalSeats,80)/c.totalSeats)?'x':''}></i>`)}</div>
+  ${c.myStatus?html`<div class="row"><b class="on">${c.myStatus}</b><button disabled=${busy} onClick=${()=>confirm(`Drop ${c.code}?`)&&act(()=>api('/registrations/'+c.myRegistrationId,'DELETE'))}>Drop</button></div>`
+  :html`<button class="go" disabled=${busy||!d.windowOpen} onClick=${()=>act(()=>api('/registrations','POST',{courseId:c.id,waitlist:c.seatsLeft<1}))}>${c.seatsLeft<1?'Join waitlist':'Register'}</button>`}</div>`)}</div>`;
+}
+const Mine=()=>html`<h1>My courses</h1><${Load} path="/registrations/my">${d=>html`<p>${d.totalCredits} / ${d.maxCredits} credit hours</p><${Table} head=${['Code','Title','Credits','Status']} rows=${d.items.map(r=>[r.code,r.title,r.creditHours,r.waitlistPosition?`Waitlist #${r.waitlistPosition}`:r.status])}/>`}<//>`;
+const Sheet=()=>html`<h1>My date sheet</h1><${Load} path="/exams/datesheet/my">${d=>!d.published?html`<div class="card">The date sheet is not published yet.</div>`:html`${!d.feePaid&&html`<div class="card" style=${{color:'var(--red)'}}>Exam entry blocked: fee unpaid</div>`}<${Table} head=${['Course','Type','Date','Time','Room']} rows=${d.items.map(e=>[e.courseCode+(e.isRevised?' (Revised)':''),e.type,e.date,e.startTime,e.room])}/><button onClick=${()=>print()}>Print</button>`}<//>`;
+
+function Exams(){
+  const [x,setX]=useState(),[busy,act]=useAct();
+  if(x)return html`<${Hall} x=${x} done=${()=>setX()}/>`;
+  return html`<h1>Online exams</h1><${Load} path="/exams/online/my">${d=>d.items.length?html`<div class="grid">${d.items.map(e=>html`<div class="card" key=${e.id}><h3>${e.courseCode}</h3><p>${e.title}</p><p class="mute">${e.state} · ${e.durationMinutes} min<br/>${day(e.opensAt)}</p>${e.blockedReason&&html`<p>${e.blockedReason}</p>`}<button class="go" disabled=${busy||!e.canTake} onClick=${()=>act(async()=>setX(await api(`/exams/${e.id}/start`,'POST')))}>${e.state==='in progress'?'Resume':'Start'}</button></div>`)}</div>`:html`<div class="card">No exams for your registered courses.</div>`}<//>`;
+}
+function Hall({x,done}){
+  const [skew]=useState(()=>Date.parse(x.serverNow)-Date.now());
+  const left=()=>Math.max(0,Math.round((Date.parse(x.deadline)-Date.now()-skew)/1000));
+  const [s,setS]=useState(left),[a,setA]=useState(x.answers),[saved,setSaved]=useState('');
+  const finish=async()=>{try{toast((await api(`/exams/${x.examId}/submit`,'POST',{})).message)}catch(e){toast(e.message)}done()};
+  useEffect(()=>{const t=setInterval(()=>{const n=left();setS(n);if(!n){clearInterval(t);finish()}},1000);return()=>clearInterval(t)},[]);
+  const pick=async(i,j)=>{setA(p=>p.map((v,k)=>k===i?j:v));setSaved('Saving…');try{await api(`/exams/${x.examId}/answer`,'POST',{index:i,choice:j});setSaved('Saved ✓')}catch(e){setSaved('Not saved');toast(e.message)}};
+  return html`<div class="card row" style=${{position:'sticky',top:0}}><b>${x.title}</b><span>${saved}</span><span class="big mono" style=${{color:s<60?'var(--red)':s<300?'var(--saf)':'var(--jade)'}}>${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}</span></div>
+  ${x.questions.map((q,i)=>html`<fieldset class="card" key=${i}><b>${i+1}. ${q.text}</b>${q.options.map((o,j)=>html`<label key=${j} style=${{display:'block',padding:6}}><input type="radio" style=${{width:'auto',marginRight:8}} name=${'q'+i} checked=${a[i]===j} onChange=${()=>pick(i,j)}/>${o}</label>`)}</fieldset>`)}
+  <button class="go" onClick=${()=>confirm('Submit the exam?')&&finish()}>Submit exam</button>`;
+}
+const Results=()=>html`<h1>My results</h1><${Load} path="/results/my">${d=>html`<div class="card"><div class="big">${d.cgpa.toFixed(2)}</div>CGPA over ${d.totalCreditHours} credit hours</div><${Trend} semesters=${d.semesters}/>
+  ${d.semesters.map(s=>html`<div key=${s.semester}><h3>Semester ${s.semester}: GPA ${s.gpa} · CGPA ${s.cgpa}</h3><${Table} head=${['Course','Exam','Marks','%','Grade']} rows=${s.exams.map(c=>[c.courseCode,c.examTitle,`${c.marks}/${c.totalMarks}`,c.percentage,c.grade])}/></div>`)}
+  <p class="mute">Grading scale: ${d.scale.map(g=>`${g.grade} ≥${g.min} (${g.points})`).join(', ')}</p>`}<//>`;
+
+function Tower(){
+  const [r,setR]=useState(),[busy,act]=useAct();
+  return html`<h1>Control tower</h1><${Load} key=${r?.requests} path="/admin/stats">${d=>html`<div class="grid">${[['Students',d.totalStudents],['Paid',d.challans.paid],['Unpaid',d.challans.unpaid],['Rejected',d.challans.rejected],['Registrations today',d.registrationsToday]].map(([l,v])=>html`<div class="card" key=${l}><div class="big">${v}</div>${l}</div>`)}</div>
+  <h3 style=${{marginTop:18}}>Nearly full courses</h3><${Table} head=${['Course','Title','Filled']} rows=${d.nearlyFull.map(c=>[c.code,c.title,`${c.enrolledCount}/${c.totalSeats}`])}/>`}<//>
+  <div class="card"><h2>Stress test lab</h2><p>50 students request a 5-seat course at the same moment.</p><button class="go" disabled=${busy} onClick=${()=>act(async()=>setR(await api('/admin/chaos','POST',{requests:50,seats:5})))}>${busy?'Running…':'Launch 50 requests'}</button>
+  ${r&&html`<div class="seats">${r.outcomes.map(o=>html`<i key=${o.n} class=${o.ok?'':'x'}></i>`)}</div><div class="stamp" style=${{color:r.correct?'var(--jade)':'var(--red)'}}>${r.succeeded} seated, ${r.rejected} rejected</div><p>${r.correct?'Zero overbooking':'Seat count mismatch'}</p>`}</div>`;
+}
+function Manage(){return html`<h1>Courses and seats</h1><${Load} path="/admin/courses?limit=100">${(d,reload)=>html`<${Seats} d=${d} reload=${reload}/>`}<//>`}
+function Seats({d,reload}){
+  const [busy,act]=useAct(reload),[ed,setEd]=useState(),[list,setList]=useState();
+  const nums=v=>({...v,creditHours:Number(v.creditHours),semester:Number(v.semester),totalSeats:Number(v.totalSeats)});
+  const csv=c=>act(async()=>{const b=await api(`/admin/courses/${c.id}/registrations?format=csv`,'GET',null,true);const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=c.code+'.csv';a.click()});
+  return html`${list&&html`<h3>${list.code} registrations</h3><${Load} path=${`/admin/courses/${list.id}/registrations`}>${d=>html`<${Table} head=${['Roll number','Name','Status']} rows=${d.items.map(x=>[x.rollNumber,x.name,x.status])}/>`}<//>`}${ed&&html`<${Form} key=${ed.id} label=${'Save '+ed.code} busy=${busy} init=${ed} fields=${[['title','Title'],['creditHours','Credit hours','number'],['semester','Semester','number'],['totalSeats','Seats','number']]} onSave=${v=>act(async()=>{const {title,creditHours,semester,totalSeats}=nums(v);const d=await api('/admin/courses/'+ed.id,'PATCH',{title,creditHours,semester,totalSeats});setEd();return d})}/>`}<${NewCourse} reload=${reload}/><${Table} head=${['Course','Filled','Waiting','']} rows=${d.items.map(c=>[c.code+' '+c.title,`${c.enrolledCount}/${c.totalSeats}`,c.waitlisted,html`<div class="row"><button disabled=${busy} onClick=${()=>{const n=prompt('Total seats for '+c.code,c.totalSeats);if(n)act(()=>api('/admin/courses/'+c.id,'PATCH',{totalSeats:Number(n)}))}}>Seats</button><button onClick=${()=>csv(c)}>CSV</button><button onClick=${()=>{setList(c);scrollTo(0,0)}}>List</button><button onClick=${()=>{setEd(c);scrollTo(0,0)}}>Edit</button></div>`])}/>`;
+}
+function Challans(){
+  const [q,setQ]=useState(''),[st,setSt]=useState(''),[p,setP]=useState(1);
+  return html`<h1>Challans</h1><input placeholder="Search number, roll number or name" value=${q} onInput=${e=>{setQ(e.target.value);setP(1)}}/><select value=${st} onChange=${e=>{setSt(e.target.value);setP(1)}}><option value="">All</option><option value="paid">Paid</option><option value="generated">Unpaid</option><option value="rejected">Rejected</option></select>
+  <${Load} path=${`/admin/challans?page=${p}&status=${st}&q=${encodeURIComponent(q)}`}>${(d,reload)=>html`<${Rows} d=${d} reload=${reload}/><div class="row"><button disabled=${p<2} onClick=${()=>setP(p-1)}>Previous</button><span>Page ${d.page} of ${d.pages}</span><button disabled=${p>=d.pages} onClick=${()=>setP(p+1)}>Next</button></div>`}<//>`;
+}
+function Rows({d,reload}){const [busy,act]=useAct(reload);return html`<${Table} head=${['Challan','Student','Amount','Status','']} rows=${d.items.map(c=>[c.challanNumber,c.rollNumber+' '+c.name,c.amount,c.status,c.status!=='rejected'&&html`<button disabled=${busy} onClick=${()=>confirm('Reject '+c.challanNumber+'?')&&act(()=>api(`/admin/challans/${c.id}/reject`,'PATCH'))}>Reject</button>`])}/>`}
+function Schedule(){return html`<h1>Windows and exams</h1><${Load} path="/admin/settings">${(d,reload)=>html`<${Slots} d=${d} reload=${reload}/>`}<//><${Load} path="/admin/window">${(d,reload)=>html`<${Gates} d=${d} reload=${reload}/>`}<//><${Load} path="/admin/exams">${(d,reload)=>html`<${ExamAdmin} d=${d} reload=${reload}/>`}<//>`}
+function Gates({d,reload}){const [busy,act]=useAct(reload);return html`<div class="card row">${d.items.map(w=>html`<button key=${w.semester} class=${w.effectivelyOpen?'on':''} disabled=${busy} onClick=${()=>act(()=>api('/admin/window','PATCH',{semester:w.semester,isOpen:!w.effectivelyOpen}))}>Semester ${w.semester}: ${w.effectivelyOpen?'open':'closed'}</button>`)}</div>`}
+function Slots({d,reload}){const [busy,act]=useAct(reload);return html`<div class="card row"><span>Staggered slots: early access is ${d.enforceSlots?'blocked':'allowed (demo mode)'}</span><button disabled=${busy} onClick=${()=>act(()=>api('/admin/settings','PATCH',{enforceSlots:!d.enforceSlots}))}>${d.enforceSlots?'Stop blocking':'Block early access'}</button></div>`}
+function ExamAdmin({d,reload}){
+  const [busy,act]=useAct(reload),[open,setOpen]=useState();
+  const edit=e=>{const v=prompt('Date, time, room (comma separated)',`${e.date},${e.startTime},${e.room}`);if(v){const [date,startTime,room]=v.split(',').map(s=>s.trim());act(()=>api('/admin/exams/'+e.id,'PATCH',{date,startTime,room}))}};
+  return html`<${Creators} reload=${reload}/>${open&&html`<${Marks} key=${open.id} exam=${open} reload=${reload}/>`}<div class="card">${d.clashes.length?d.clashes.map((c,i)=>html`<p key=${i} style=${{color:'var(--red)'}}>${c.message}</p>`):html`<p>No clashes.</p>`}<button class="go" disabled=${busy} onClick=${()=>act(()=>api('/admin/datesheet/publish','PATCH'))}>Publish date sheet</button></div>
+  <${Table} head=${['Course','Exam','When','Room','']} rows=${d.items.map(e=>[e.courseCode,e.title,e.kind==='online'?day(e.opensAt):`${e.date} ${e.startTime}`,e.room||'Online',html`<div class="row">${e.kind==='datesheet'&&html`<button class=${e.hasClash?'on':''} onClick=${()=>edit(e)}>Edit</button>`}<button onClick=${()=>setOpen(e)}>Marks</button><button disabled=${busy||e.isResultPublished} onClick=${()=>act(()=>api('/admin/results/publish','PATCH',{examId:e.id}))}>${e.isResultPublished?'Published':'Publish results'}</button></div>`])}/>`;
+}
+const Notes=()=>html`<h1>Notifications</h1><${Load} path="/notifications">${d=>html`<${Table} head=${['Message','Time']} rows=${d.items.map(n=>[n.message,day(n.createdAt)])}/>`}<//>`;
+
+const save=async(path,name)=>{try{const b=await api(path,'GET',null,true);const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;a.click()}catch(e){toast(e.message)}};
+function Form({fields,label,onSave,busy,init={}}){
+  const [v,set]=useState(init);
+  return html`<form class="card" onSubmit=${e=>{e.preventDefault();onSave(v)}}><h3>${label}</h3>${fields.map(([k,l,t])=>html`<label key=${k}>${l}${t==='area'?html`<textarea rows="8" style=${{width:'100%',font:'inherit'}} onInput=${e=>set({...v,[k]:e.target.value})}/>`:html`<input type=${t||'text'} value=${v[k]??''} onInput=${e=>set({...v,[k]:e.target.value})}/>`}</label>`)}<button class="go" disabled=${busy}>${label}</button></form>`;
+}
+function Home(){
+  const [now,setNow]=useState(Date.now());
+  useEffect(()=>{const t=setInterval(()=>setNow(Date.now()),1000);return()=>clearInterval(t)},[]);
+  return html`<div class="grid"><${Load} path="/auth/me">${({user})=>{const at=user.slot?.slot?.slotStart,s=Math.max(0,Math.floor((Date.parse(at)-now)/1000));return html`<div class="card"><h2>${user.name}</h2><p>${user.rollNumber}, semester ${user.semester}</p><div class="big mono">${!at?'No slot':s?`${Math.floor(s/3600)}h ${Math.floor(s/60)%60}m ${s%60}s`:'Slot started'}</div><p class="mute">Registration slot${user.slot?.enforced?' (enforced)':''}</p></div>`}}<//>
+  <${Load} path="/results/cgpa">${d=>html`<div class="card"><div style=${{width:120,height:120,borderRadius:'50%',display:'grid',placeItems:'center',background:`conic-gradient(var(--jade) ${d.cgpa*90}deg,var(--line) 0)`}}><div class="big" style=${{background:'var(--card)',borderRadius:'50%',width:96,height:96,display:'grid',placeItems:'center'}}>${d.cgpa.toFixed(2)}</div></div><p>CGPA</p></div>`}<//>
+  <${Load} path="/fees/my-challan">${d=>html`<div class="card"><div class="big">${d.challan.status==='generated'?'Unpaid':d.challan.status}</div><p>Fee: Rs ${d.challan.amount.toLocaleString()}, due ${d.challan.dueDate}</p><a class="on" href="#fee">Open challan</a></div>`}<//>
+  <${Load} path="/registrations/my">${d=>html`<div class="card"><div class="big">${d.totalCredits} / ${d.maxCredits}</div><p>Credit hours</p><progress value=${d.totalCredits} max=${d.maxCredits}></progress></div>`}<//></div>`;
+}
+function Students(){
+  const [q,setQ]=useState(''),[p,setP]=useState(1);
+  return html`<h1>Students</h1><input placeholder="Search name or roll number" onInput=${e=>{setQ(e.target.value);setP(1)}}/><${Load} path=${`/admin/students?page=${p}&q=${encodeURIComponent(q)}`}>${d=>html`<${Table} head=${['Roll number','Name','Semester','Fee']} rows=${d.items.map(s=>[s.rollNumber,s.name,s.semester,s.challanStatus||'none'])}/><div class="row"><button disabled=${p<2} onClick=${()=>setP(p-1)}>Previous</button><span>Page ${d.page} of ${d.pages}</span><button disabled=${p>=d.pages} onClick=${()=>setP(p+1)}>Next</button></div>`}<//>`;
+}
+function Marks({exam,reload}){
+  const [busy,act]=useAct(reload);
+  return html`<div class="card"><h3>${exam.courseCode}: ${exam.title}</h3>
+  <${Load} key=${String(busy)} path=${`/admin/exams/${exam.id}/results`}>${d=>html`<${Table} head=${['Roll number','Name','Marks','']} rows=${d.items.map(r=>[r.rollNumber,r.name,r.marks??r.attemptScore??'-',html`<button disabled=${busy} onClick=${()=>{const m=prompt(`Marks out of ${d.exam.totalMarks} for ${r.rollNumber}`,r.marks??r.attemptScore??'');if(m!==null&&m!=='')act(()=>api(`/admin/exams/${exam.id}/marks`,'PUT',{rollNumber:r.rollNumber,marks:Number(m)}))}}>Edit</button>`])}/>`}<//>
+  <${Load} path=${'/admin/results/course/'+exam.courseCode}>${s=>html`<p>Course average ${s.average??'-'}%, highest ${s.highest??'-'}%, lowest ${s.lowest??'-'}%</p>`}<//><button onClick=${()=>save(`/admin/results/course/${exam.courseCode}?format=csv`,exam.courseCode+'-results.csv')}>Results CSV</button></div>`;
+}
+function Creators({reload,teacher}){
+  const [busy,act]=useAct(reload);
+  const online=v=>act(()=>{const questions=(v.q||'').split('\n').filter(l=>l.trim()).map(l=>{const p=l.split('|').map(s=>s.trim());return{text:p[0],options:p.slice(1,5),correctIndex:Number(p[5])-1,marks:Number(p[6]||1)}});if(!v.opensAt||!v.closesAt)throw new Error('Set the open and close times.');return api('/admin/exams','POST',{...v,questions,opensAt:new Date(v.opensAt).toISOString(),closesAt:new Date(v.closesAt).toISOString()})});
+  return html`<div class="grid" style=${{marginBottom:14}}>${!teacher&&html`<${Form} label="Add date sheet entry" busy=${busy} fields=${[['courseCode','Course code'],['type','Type: midterm or final'],['date','Date','date'],['startTime','Start time','time'],['durationMinutes','Minutes','number'],['room','Room']]} onSave=${v=>act(()=>api('/admin/exams','POST',v))}/>`}
+  <${Form} label="Create online exam" busy=${busy} fields=${[['courseCode','Course code'],['title','Title'],['durationMinutes','Minutes','number'],['opensAt','Opens','datetime-local'],['closesAt','Closes','datetime-local'],['q','10+ lines: question | A | B | C | D | correct 1-4 | marks','area']]} onSave=${online}/></div>`;
+}
+function NewCourse({reload}){
+  const [busy,act]=useAct(reload);
+  return html`<${Form} label="Add course" busy=${busy} fields=${[['code','Code'],['title','Title'],['creditHours','Credit hours','number'],['semester','Semester','number'],['totalSeats','Seats','number']]} onSave=${v=>act(()=>api('/admin/courses','POST',{...v,creditHours:Number(v.creditHours),semester:Number(v.semester),totalSeats:Number(v.totalSeats)}))}/>`;
+}
+function Trend({semesters:a}){
+  if(!a.length)return null;
+  const x=i=>30+i*(a.length>1?540/(a.length-1):0),y=v=>130-v*28;
+  return html`<div class="card"><h3>CGPA trend</h3><svg viewBox="0 0 600 160" width="100%" role="img" aria-label="CGPA by semester"><polyline fill="none" stroke="var(--jade)" stroke-width="3" points=${a.map((s,i)=>x(i)+','+y(s.cgpa)).join(' ')}/>${a.map((s,i)=>html`<g key=${i} fill="var(--text)" text-anchor="middle" font-size="12"><circle cx=${x(i)} cy=${y(s.cgpa)} r="5" fill="var(--saf)"/><text x=${x(i)} y=${y(s.cgpa)-10}>${s.cgpa}</text><text x=${x(i)} y="155">Sem ${s.semester}</text></g>`)}</svg></div>`;
+}
+function Teach(){return html`<h1>Teacher desk</h1><${Load} path="/admin/exams?kind=online">${(d,reload)=>html`<${TeachList} d=${d} reload=${reload}/>`}<//>`}
+function TeachList({d,reload}){
+  const [open,setOpen]=useState();
+  return html`<${Creators} reload=${reload} teacher/>${open&&html`<${Marks} key=${open.id} exam=${open}/>`}<${Table} head=${['Course','Exam','Opens','']} rows=${d.items.map(e=>[e.courseCode,e.title,day(e.opensAt),html`<button onClick=${()=>setOpen(e)}>Marks</button>`])}/>`;
+}
+const STUDENT={home:['Dashboard',Home],fee:['Fee',Fee],register:['Register',Courses],courses:['My courses',Mine],datesheet:['Date sheet',Sheet],exams:['Exams',Exams],results:['Results',Results],alerts:['Alerts',Notes]};
+const ADMIN={tower:['Control tower',Tower],students:['Students',Students],seats:['Courses',Manage],challans:['Challans',Challans],schedule:['Schedule',Schedule]};
+function App(){
+  const [hash,setHash]=useState(location.hash.slice(1)),[user,setUser]=useState(localStorage.getItem('token')?undefined:null),[err,setErr]=useState('');
+  useEffect(()=>{onhashchange=()=>setHash(location.hash.slice(1));if(user===undefined)api('/auth/me').then(d=>setUser(d.user),e=>setErr(e.message))},[]);
+  if(err)return html`<main><p>${err}</p><button onClick=${()=>location.reload()}>Retry</button></main>`;
+  if(user===undefined)return html`<main>Loading…</main>`;
+  const pages={...(user?.role==='admin'?ADMIN:user?.role==='student'?STUDENT:user?.role==='teacher'?{desk:['Teacher desk',Teach]}:{}),verify:['Verify challan',Verify]};
+  const key=pages[hash]?hash:user&&!hash?Object.keys(pages)[0]:hash;
+  const Page=pages[key]?.[1]||(!user?Login:()=>html`<div class="card"><h2>Gate closed</h2>You are not cleared for this page.</div>`);
+  const out=async()=>{try{await api('/auth/logout','POST')}catch{}logoutLocal()};
+  return html`<header><b class="big" style=${{fontSize:18}}>✈ University Chaos Portal</b>
+  <nav>${Object.entries(pages).map(([k,[label]])=>html`<button key=${k} class=${k===key?'on':''} onClick=${()=>location.hash=k}>${label}</button>`)}</nav>
+  <button onClick=${()=>document.documentElement.classList.toggle('light')}>Theme</button>${user?html`<button onClick=${out}>Log out</button>`:html`<button onClick=${()=>location.hash=''}>Log in</button>`}</header>
+  <main><${Page} key=${key}/></main>`;
+}
+ReactDOM.createRoot(document.getElementById('root')).render(html`<${App}/>`);
+</script>
+</body>
+</html>

@@ -1,0 +1,134 @@
+[
+  {
+    "challanNumber": "CH-2027S-00040",
+    "verificationCode": "T3VPD4EV",
+    "expectedResult": "GENUINE_PAID",
+    "note": "valid challan with correct code"
+  },
+  {
+    "challanNumber": "CH-2027S-00102",
+    "verificationCode": "3H7YG4RW",
+    "expectedResult": "GENUINE_PAID",
+    "note": "valid challan with correct code"
+  },
+  {
+    "challanNumber": "CH-2027S-00001",
+    "verificationCode": "MGWTEUWL",
+    "expectedResult": "GENUINE_PAID",
+    "note": "valid challan with correct code"
+  },
+  {
+    "challanNumber": "CH-2027S-00066",
+    "verificationCode": "7R3RW4C9",
+    "expectedResult": "GENUINE_PAID",
+    "note": "valid challan with correct code"
+  },
+  {
+    "challanNumber": "CH-2027S-00052",
+    "verificationCode": "9BVQZF74",
+    "expectedResult": "GENUINE_PAID",
+    "note": "valid challan with correct code"
+  },
+  {
+    "challanNumber": "CH-2027S-00105",
+    "verificationCode": "9XMHFYRK",
+    "expectedResult": "GENUINE_PAID",
+    "note": "valid challan with correct code"
+  },
+  {
+    "challanNumber": "CH-2027S-00110",
+    "verificationCode": "VQM4SCS7",
+    "expectedResult": "GENUINE_PAID",
+    "note": "valid challan with correct code"
+  },
+  {
+    "challanNumber": "CH-2027S-00118",
+    "verificationCode": "GE2CJ6BU",
+    "expectedResult": "GENUINE_PAID",
+    "note": "valid challan with correct code"
+  },
+  {
+    "challanNumber": "CH-2027S-00152",
+    "verificationCode": "92Y3T74C",
+    "expectedResult": "INVALID_CODE",
+    "note": "real challan number, wrong code"
+  },
+  {
+    "challanNumber": "CH-2027S-00062",
+    "verificationCode": "EVFDPRNZ",
+    "expectedResult": "INVALID_CODE",
+    "note": "real challan number, wrong code"
+  },
+  {
+    "challanNumber": "CH-2027S-00014",
+    "verificationCode": "MEST9EKE",
+    "expectedResult": "INVALID_CODE",
+    "note": "real challan number, wrong code"
+  },
+  {
+    "challanNumber": "CH-2027S-00197",
+    "verificationCode": "66KB5RA5",
+    "expectedResult": "INVALID_CODE",
+    "note": "real challan number, wrong code"
+  },
+  {
+    "challanNumber": "CH-2027S-00009",
+    "verificationCode": "",
+    "expectedResult": "UNPAID",
+    "note": "genuine challan that has not been paid"
+  },
+  {
+    "challanNumber": "CH-2027S-00061",
+    "verificationCode": "",
+    "expectedResult": "UNPAID",
+    "note": "genuine challan that has not been paid"
+  },
+  {
+    "challanNumber": "CH-2027S-00130",
+    "verificationCode": "",
+    "expectedResult": "UNPAID",
+    "note": "genuine challan that has not been paid"
+  },
+  {
+    "challanNumber": "CH-2027S-00045",
+    "verificationCode": "",
+    "expectedResult": "REJECTED",
+    "note": "challan rejected by admin"
+  },
+  {
+    "challanNumber": "CH-2027S-00155",
+    "verificationCode": "",
+    "expectedResult": "REJECTED",
+    "note": "challan rejected by admin"
+  },
+  {
+    "challanNumber": "CH-2027S-93939",
+    "verificationCode": "UB24A93Q",
+    "expectedResult": "NOT_FOUND",
+    "note": "fake challan number that does not exist"
+  },
+  {
+    "challanNumber": "CH-2027S-93249",
+    "verificationCode": "GK9TD5UP",
+    "expectedResult": "NOT_FOUND",
+    "note": "fake challan number that does not exist"
+  },
+  {
+    "challanNumber": "CH-2027S-98857",
+    "verificationCode": "242VV7LM",
+    "expectedResult": "NOT_FOUND",
+    "note": "fake challan number that does not exist"
+  },
+  {
+    "challanNumber": "CH-2027S-90321",
+    "verificationCode": "EP5A6RMW",
+    "expectedResult": "NOT_FOUND",
+    "note": "fake challan number that does not exist"
+  },
+  {
+    "challanNumber": "CH-2027S-94889",
+    "verificationCode": "7BFLTM7D",
+    "expectedResult": "NOT_FOUND",
+    "note": "fake challan number that does not exist"
+  }
+]

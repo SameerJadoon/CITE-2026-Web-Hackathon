@@ -1,0 +1,26 @@
+[
+  {
+    "semester": 2,
+    "opensAt": "2027-01-05T08:00:00+05:00",
+    "closesAt": "2027-01-12T23:59:00+05:00",
+    "isOpen": true
+  },
+  {
+    "semester": 4,
+    "opensAt": "2026-12-01T08:00:00+05:00",
+    "closesAt": "2026-12-08T23:59:00+05:00",
+    "isOpen": false
+  },
+  {
+    "semester": 6,
+    "opensAt": "2027-01-05T08:00:00+05:00",
+    "closesAt": "2027-01-12T23:59:00+05:00",
+    "isOpen": true
+  },
+  {
+    "semester": 8,
+    "opensAt": "2027-01-05T08:00:00+05:00",
+    "closesAt": "2027-01-12T23:59:00+05:00",
+    "isOpen": true
+  }
+]

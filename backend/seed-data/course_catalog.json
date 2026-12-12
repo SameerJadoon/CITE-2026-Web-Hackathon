@@ -1,0 +1,310 @@
+[
+  {
+    "courseCode": "CSC100",
+    "title": "Introduction to ICT",
+    "creditHours": 3,
+    "semester": 1,
+    "offeredThisTerm": false
+  },
+  {
+    "courseCode": "CSC101",
+    "title": "Programming Fundamentals",
+    "creditHours": 4,
+    "semester": 1,
+    "offeredThisTerm": false
+  },
+  {
+    "courseCode": "MTH101",
+    "title": "Calculus I",
+    "creditHours": 3,
+    "semester": 1,
+    "offeredThisTerm": false
+  },
+  {
+    "courseCode": "ENG101",
+    "title": "English Composition",
+    "creditHours": 3,
+    "semester": 1,
+    "offeredThisTerm": false
+  },
+  {
+    "courseCode": "HUM100",
+    "title": "Ideology and Constitution of Pakistan",
+    "creditHours": 2,
+    "semester": 1,
+    "offeredThisTerm": false
+  },
+  {
+    "courseCode": "PHY110",
+    "title": "Applied Physics",
+    "creditHours": 3,
+    "semester": 2,
+    "offeredThisTerm": true
+  },
+  {
+    "courseCode": "MTH102",
+    "title": "Calculus II",
+    "creditHours": 3,
+    "semester": 2,
+    "offeredThisTerm": true
+  },
+  {
+    "courseCode": "CSC102",
+    "title": "Object Oriented Programming",
+    "creditHours": 4,
+    "semester": 2,
+    "offeredThisTerm": true
+  },
+  {
+    "courseCode": "ENG102",
+    "title": "Technical Writing",
+    "creditHours": 3,
+    "semester": 2,
+    "offeredThisTerm": true
+  },
+  {
+    "courseCode": "CSC103",
+    "title": "Digital Logic Design",
+    "creditHours": 3,
+    "semester": 2,
+    "offeredThisTerm": true
+  },
+  {
+    "courseCode": "HUM101",
+    "title": "Islamic Studies",
+    "creditHours": 2,
+    "semester": 2,
+    "offeredThisTerm": true
+  },
+  {
+    "courseCode": "CSC231",
+    "title": "Discrete Structures",
+    "creditHours": 3,
+    "semester": 3,
+    "offeredThisTerm": false
+  },
+  {
+    "courseCode": "MTH231",
+    "title": "Linear Algebra",
+    "creditHours": 3,
+    "semester": 3,
+    "offeredThisTerm": false
+  },
+  {
+    "courseCode": "CSC232",
+    "title": "Python for Data Science",
+    "creditHours": 3,
+    "semester": 3,
+    "offeredThisTerm": false
+  },
+  {
+    "courseCode": "ECO231",
+    "title": "Principles of Economics",
+    "creditHours": 2,
+    "semester": 3,
+    "offeredThisTerm": false
+  },
+  {
+    "courseCode": "CSC234",
+    "title": "Web Fundamentals",
+    "creditHours": 3,
+    "semester": 3,
+    "offeredThisTerm": false
+  },
+  {
+    "courseCode": "CSC241",
+    "title": "Data Structures and Algorithms",
+    "creditHours": 4,
+    "semester": 4,
+    "offeredThisTerm": true
+  },
+  {
+    "courseCode": "CSC243",
+    "title": "Database Systems",
+    "creditHours": 3,
+    "semester": 4,
+    "offeredThisTerm": true
+  },
+  {
+    "courseCode": "CSC245",
+    "title": "Computer Organization",
+    "creditHours": 3,
+    "semester": 4,
+    "offeredThisTerm": true
+  },
+  {
+    "courseCode": "MTH241",
+    "title": "Probability and Statistics",
+    "creditHours": 3,
+    "semester": 4,
+    "offeredThisTerm": true
+  },
+  {
+    "courseCode": "CSC247",
+    "title": "Software Engineering",
+    "creditHours": 3,
+    "semester": 4,
+    "offeredThisTerm": true
+  },
+  {
+    "courseCode": "HUM241",
+    "title": "Pakistan Studies",
+    "creditHours": 2,
+    "semester": 4,
+    "offeredThisTerm": true
+  },
+  {
+    "courseCode": "CSC351",
+    "title": "Operating Systems",
+    "creditHours": 3,
+    "semester": 5,
+    "offeredThisTerm": false
+  },
+  {
+    "courseCode": "CSC352",
+    "title": "Theory of Automata",
+    "creditHours": 3,
+    "semester": 5,
+    "offeredThisTerm": false
+  },
+  {
+    "courseCode": "CSC353",
+    "title": "Software Design and Architecture",
+    "creditHours": 3,
+    "semester": 5,
+    "offeredThisTerm": false
+  },
+  {
+    "courseCode": "CSC354",
+    "title": "Software Project Management",
+    "creditHours": 3,
+    "semester": 5,
+    "offeredThisTerm": false
+  },
+  {
+    "courseCode": "MTH351",
+    "title": "Numerical Computing",
+    "creditHours": 3,
+    "semester": 5,
+    "offeredThisTerm": false
+  },
+  {
+    "courseCode": "CSC361",
+    "title": "Web Engineering",
+    "creditHours": 3,
+    "semester": 6,
+    "offeredThisTerm": true
+  },
+  {
+    "courseCode": "CSC362",
+    "title": "Artificial Intelligence",
+    "creditHours": 3,
+    "semester": 6,
+    "offeredThisTerm": true
+  },
+  {
+    "courseCode": "CSC363",
+    "title": "Cloud Computing",
+    "creditHours": 3,
+    "semester": 6,
+    "offeredThisTerm": true
+  },
+  {
+    "courseCode": "CSC364",
+    "title": "Computer Networks",
+    "creditHours": 3,
+    "semester": 6,
+    "offeredThisTerm": true
+  },
+  {
+    "courseCode": "CSC365",
+    "title": "Information Security",
+    "creditHours": 3,
+    "semester": 6,
+    "offeredThisTerm": true
+  },
+  {
+    "courseCode": "CSC366",
+    "title": "Mobile App Development",
+    "creditHours": 3,
+    "semester": 6,
+    "offeredThisTerm": true
+  },
+  {
+    "courseCode": "CSC367",
+    "title": "Human Computer Interaction",
+    "creditHours": 2,
+    "semester": 6,
+    "offeredThisTerm": true
+  },
+  {
+    "courseCode": "CSC471",
+    "title": "Compiler Construction",
+    "creditHours": 3,
+    "semester": 7,
+    "offeredThisTerm": false
+  },
+  {
+    "courseCode": "CSC472",
+    "title": "Parallel Computing",
+    "creditHours": 3,
+    "semester": 7,
+    "offeredThisTerm": false
+  },
+  {
+    "courseCode": "CSC473",
+    "title": "Final Year Project I",
+    "creditHours": 3,
+    "semester": 7,
+    "offeredThisTerm": false
+  },
+  {
+    "courseCode": "CSC474",
+    "title": "Technical Elective",
+    "creditHours": 3,
+    "semester": 7,
+    "offeredThisTerm": false
+  },
+  {
+    "courseCode": "MGT471",
+    "title": "Management for Engineers",
+    "creditHours": 2,
+    "semester": 7,
+    "offeredThisTerm": false
+  },
+  {
+    "courseCode": "CSC481",
+    "title": "Final Year Project II",
+    "creditHours": 3,
+    "semester": 8,
+    "offeredThisTerm": true
+  },
+  {
+    "courseCode": "CSC482",
+    "title": "Distributed Systems",
+    "creditHours": 3,
+    "semester": 8,
+    "offeredThisTerm": true
+  },
+  {
+    "courseCode": "CSC483",
+    "title": "Machine Learning",
+    "creditHours": 3,
+    "semester": 8,
+    "offeredThisTerm": true
+  },
+  {
+    "courseCode": "CSC484",
+    "title": "Professional Practices",
+    "creditHours": 2,
+    "semester": 8,
+    "offeredThisTerm": true
+  },
+  {
+    "courseCode": "CSC485",
+    "title": "Entrepreneurship",
+    "creditHours": 2,
+    "semester": 8,
+    "offeredThisTerm": true
+  }
+]

@@ -1,0 +1,368 @@
+[
+  {
+    "courseCode": "CSC361",
+    "title": "Web Engineering - Quiz 1 (READY NOW)",
+    "type": "quiz",
+    "durationMinutes": 15,
+    "totalMarks": 10,
+    "opensInMinutes": -5,
+    "closesInMinutes": 240,
+    "demoNote": "Window is open when seeded: use for the live exam demo",
+    "questions": [
+      {
+        "text": "Which HTTP method is normally used to create a new resource in a REST API?",
+        "options": [
+          "GET",
+          "POST",
+          "DELETE",
+          "HEAD"
+        ],
+        "correctIndex": 1,
+        "marks": 1
+      },
+      {
+        "text": "Which React hook is used to keep local state inside a function component?",
+        "options": [
+          "useFetch",
+          "useRouter",
+          "useState",
+          "useServer"
+        ],
+        "correctIndex": 2,
+        "marks": 1
+      },
+      {
+        "text": "What does MERN stand for?",
+        "options": [
+          "MySQL, Express, React, Node.js",
+          "MongoDB, Express, React, Node.js",
+          "MongoDB, Ember, Redux, Next.js",
+          "MariaDB, Express, Remix, Node.js"
+        ],
+        "correctIndex": 1,
+        "marks": 1
+      },
+      {
+        "text": "Which HTTP status code means the requested resource was not found?",
+        "options": [
+          "200",
+          "301",
+          "404",
+          "500"
+        ],
+        "correctIndex": 2,
+        "marks": 1
+      },
+      {
+        "text": "In Express, what is a middleware?",
+        "options": [
+          "A database driver",
+          "A function with access to req, res and next",
+          "A React component",
+          "A CSS preprocessor"
+        ],
+        "correctIndex": 1,
+        "marks": 1
+      },
+      {
+        "text": "Which MongoDB method inserts a single document into a collection?",
+        "options": [
+          "insertOne()",
+          "addOne()",
+          "push()",
+          "saveRow()"
+        ],
+        "correctIndex": 0,
+        "marks": 1
+      },
+      {
+        "text": "What does JWT stand for?",
+        "options": [
+          "Java Web Tool",
+          "JSON Web Token",
+          "JavaScript Wrapper Type",
+          "Joint Web Transfer"
+        ],
+        "correctIndex": 1,
+        "marks": 1
+      },
+      {
+        "text": "Which HTTP status code means the user is not authenticated?",
+        "options": [
+          "401",
+          "201",
+          "304",
+          "418"
+        ],
+        "correctIndex": 0,
+        "marks": 1
+      },
+      {
+        "text": "Which Node.js library is commonly used to hash passwords?",
+        "options": [
+          "lodash",
+          "bcrypt",
+          "axios",
+          "morgan"
+        ],
+        "correctIndex": 1,
+        "marks": 1
+      },
+      {
+        "text": "In Mongoose, what defines the structure of documents in a collection?",
+        "options": [
+          "Router",
+          "Schema",
+          "Middleware",
+          "Cursor"
+        ],
+        "correctIndex": 1,
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "courseCode": "CSC362",
+    "title": "Artificial Intelligence - Quiz 1 (OPENS TOMORROW)",
+    "type": "quiz",
+    "durationMinutes": 15,
+    "totalMarks": 10,
+    "opensInMinutes": 1440,
+    "closesInMinutes": 1680,
+    "demoNote": "Not open yet: starting it must be rejected",
+    "questions": [
+      {
+        "text": "Which search algorithm explores a graph level by level using a queue?",
+        "options": [
+          "Depth-first search",
+          "Breadth-first search",
+          "Hill climbing",
+          "Minimax"
+        ],
+        "correctIndex": 1,
+        "marks": 1
+      },
+      {
+        "text": "In A* search, the evaluation function is:",
+        "options": [
+          "f(n) = g(n) + h(n)",
+          "f(n) = g(n) - h(n)",
+          "f(n) = h(n) only",
+          "f(n) = g(n) x h(n)"
+        ],
+        "correctIndex": 0,
+        "marks": 1
+      },
+      {
+        "text": "Supervised learning requires:",
+        "options": [
+          "Only unlabeled data",
+          "Labeled training data",
+          "No data at all",
+          "Only reward signals"
+        ],
+        "correctIndex": 1,
+        "marks": 1
+      },
+      {
+        "text": "Which of these is a classification problem?",
+        "options": [
+          "Predicting a house price",
+          "Predicting whether an email is spam",
+          "Grouping customers by behavior",
+          "Compressing an image"
+        ],
+        "correctIndex": 1,
+        "marks": 1
+      },
+      {
+        "text": "Who proposed the Turing Test?",
+        "options": [
+          "John McCarthy",
+          "Alan Turing",
+          "Marvin Minsky",
+          "Geoffrey Hinton"
+        ],
+        "correctIndex": 1,
+        "marks": 1
+      },
+      {
+        "text": "Overfitting means the model:",
+        "options": [
+          "Performs poorly on training data",
+          "Performs well on training data but poorly on unseen data",
+          "Has too few parameters",
+          "Never converges"
+        ],
+        "correctIndex": 1,
+        "marks": 1
+      },
+      {
+        "text": "What is the purpose of an activation function in a neural network?",
+        "options": [
+          "To store weights",
+          "To introduce non-linearity",
+          "To load data",
+          "To reduce the dataset"
+        ],
+        "correctIndex": 1,
+        "marks": 1
+      },
+      {
+        "text": "Which technique helps reduce overfitting?",
+        "options": [
+          "Dropout or regularization",
+          "Using fewer training examples",
+          "Removing the validation set",
+          "Increasing the learning rate to infinity"
+        ],
+        "correctIndex": 0,
+        "marks": 1
+      },
+      {
+        "text": "Which of these is an unsupervised learning algorithm?",
+        "options": [
+          "Linear regression",
+          "K-Means clustering",
+          "Logistic regression",
+          "Decision tree classifier"
+        ],
+        "correctIndex": 1,
+        "marks": 1
+      },
+      {
+        "text": "The minimax algorithm is mainly used in:",
+        "options": [
+          "Two-player adversarial games",
+          "Image compression",
+          "Database indexing",
+          "Network routing tables"
+        ],
+        "correctIndex": 0,
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "courseCode": "CSC241",
+    "title": "Data Structures - Quiz 1 (CLOSED)",
+    "type": "quiz",
+    "durationMinutes": 15,
+    "totalMarks": 10,
+    "opensInMinutes": -2880,
+    "closesInMinutes": -2640,
+    "demoNote": "Window already ended: starting it must be rejected",
+    "questions": [
+      {
+        "text": "What is the time complexity of binary search on a sorted array?",
+        "options": [
+          "O(n)",
+          "O(log n)",
+          "O(n log n)",
+          "O(1)"
+        ],
+        "correctIndex": 1,
+        "marks": 1
+      },
+      {
+        "text": "Which data structure follows LIFO order?",
+        "options": [
+          "Queue",
+          "Stack",
+          "Heap",
+          "Graph"
+        ],
+        "correctIndex": 1,
+        "marks": 1
+      },
+      {
+        "text": "Which data structure is typically used to implement breadth-first search?",
+        "options": [
+          "Stack",
+          "Queue",
+          "Binary tree",
+          "Hash map"
+        ],
+        "correctIndex": 1,
+        "marks": 1
+      },
+      {
+        "text": "What is the worst-case time complexity of quicksort?",
+        "options": [
+          "O(n log n)",
+          "O(n)",
+          "O(n^2)",
+          "O(log n)"
+        ],
+        "correctIndex": 2,
+        "marks": 1
+      },
+      {
+        "text": "What is the average time complexity of a lookup in a hash table?",
+        "options": [
+          "O(1)",
+          "O(n)",
+          "O(log n)",
+          "O(n^2)"
+        ],
+        "correctIndex": 0,
+        "marks": 1
+      },
+      {
+        "text": "Which traversal of a binary search tree gives keys in sorted order?",
+        "options": [
+          "Preorder",
+          "Postorder",
+          "Inorder",
+          "Level order"
+        ],
+        "correctIndex": 2,
+        "marks": 1
+      },
+      {
+        "text": "How many edges does a tree with n nodes have?",
+        "options": [
+          "n",
+          "n + 1",
+          "n - 1",
+          "2n"
+        ],
+        "correctIndex": 2,
+        "marks": 1
+      },
+      {
+        "text": "Which structure is best suited to implement a priority queue?",
+        "options": [
+          "Heap",
+          "Stack",
+          "Linked list",
+          "Array of arrays"
+        ],
+        "correctIndex": 0,
+        "marks": 1
+      },
+      {
+        "text": "What is the time complexity of inserting a node at the head of a singly linked list?",
+        "options": [
+          "O(n)",
+          "O(1)",
+          "O(log n)",
+          "O(n^2)"
+        ],
+        "correctIndex": 1,
+        "marks": 1
+      },
+      {
+        "text": "Which sorting algorithm is stable and has O(n log n) worst-case time?",
+        "options": [
+          "Quick sort",
+          "Heap sort",
+          "Merge sort",
+          "Selection sort"
+        ],
+        "correctIndex": 2,
+        "marks": 1
+      }
+    ]
+  }
+]

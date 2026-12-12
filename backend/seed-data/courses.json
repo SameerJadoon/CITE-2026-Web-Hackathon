@@ -1,0 +1,218 @@
+[
+  {
+    "code": "PHY110",
+    "title": "Applied Physics",
+    "creditHours": 3,
+    "semester": 2,
+    "department": "Computing",
+    "totalSeats": 60,
+    "enrolledCount": 9
+  },
+  {
+    "code": "MTH102",
+    "title": "Calculus II",
+    "creditHours": 3,
+    "semester": 2,
+    "department": "Computing",
+    "totalSeats": 60,
+    "enrolledCount": 6
+  },
+  {
+    "code": "CSC102",
+    "title": "Object Oriented Programming",
+    "creditHours": 4,
+    "semester": 2,
+    "department": "Computing",
+    "totalSeats": 60,
+    "enrolledCount": 7
+  },
+  {
+    "code": "ENG102",
+    "title": "Technical Writing",
+    "creditHours": 3,
+    "semester": 2,
+    "department": "Computing",
+    "totalSeats": 60,
+    "enrolledCount": 8
+  },
+  {
+    "code": "CSC103",
+    "title": "Digital Logic Design",
+    "creditHours": 3,
+    "semester": 2,
+    "department": "Computing",
+    "totalSeats": 60,
+    "enrolledCount": 4
+  },
+  {
+    "code": "HUM101",
+    "title": "Islamic Studies",
+    "creditHours": 2,
+    "semester": 2,
+    "department": "Computing",
+    "totalSeats": 60,
+    "enrolledCount": 5
+  },
+  {
+    "code": "CSC241",
+    "title": "Data Structures and Algorithms",
+    "creditHours": 4,
+    "semester": 4,
+    "department": "Computing",
+    "totalSeats": 60,
+    "enrolledCount": 6
+  },
+  {
+    "code": "CSC243",
+    "title": "Database Systems",
+    "creditHours": 3,
+    "semester": 4,
+    "department": "Computing",
+    "totalSeats": 60,
+    "enrolledCount": 5
+  },
+  {
+    "code": "CSC245",
+    "title": "Computer Organization",
+    "creditHours": 3,
+    "semester": 4,
+    "department": "Computing",
+    "totalSeats": 60,
+    "enrolledCount": 6
+  },
+  {
+    "code": "MTH241",
+    "title": "Probability and Statistics",
+    "creditHours": 3,
+    "semester": 4,
+    "department": "Computing",
+    "totalSeats": 60,
+    "enrolledCount": 1
+  },
+  {
+    "code": "CSC247",
+    "title": "Software Engineering",
+    "creditHours": 3,
+    "semester": 4,
+    "department": "Computing",
+    "totalSeats": 60,
+    "enrolledCount": 4
+  },
+  {
+    "code": "HUM241",
+    "title": "Pakistan Studies",
+    "creditHours": 2,
+    "semester": 4,
+    "department": "Computing",
+    "totalSeats": 60,
+    "enrolledCount": 5
+  },
+  {
+    "code": "CSC361",
+    "title": "Web Engineering",
+    "creditHours": 3,
+    "semester": 6,
+    "department": "Computing",
+    "totalSeats": 60,
+    "enrolledCount": 3
+  },
+  {
+    "code": "CSC362",
+    "title": "Artificial Intelligence",
+    "creditHours": 3,
+    "semester": 6,
+    "department": "Computing",
+    "totalSeats": 60,
+    "enrolledCount": 2
+  },
+  {
+    "code": "CSC363",
+    "title": "Cloud Computing",
+    "creditHours": 3,
+    "semester": 6,
+    "department": "Computing",
+    "totalSeats": 3,
+    "enrolledCount": 2
+  },
+  {
+    "code": "CSC364",
+    "title": "Computer Networks",
+    "creditHours": 3,
+    "semester": 6,
+    "department": "Computing",
+    "totalSeats": 60,
+    "enrolledCount": 1
+  },
+  {
+    "code": "CSC365",
+    "title": "Information Security",
+    "creditHours": 3,
+    "semester": 6,
+    "department": "Computing",
+    "totalSeats": 60,
+    "enrolledCount": 1
+  },
+  {
+    "code": "CSC366",
+    "title": "Mobile App Development",
+    "creditHours": 3,
+    "semester": 6,
+    "department": "Computing",
+    "totalSeats": 5,
+    "enrolledCount": 1
+  },
+  {
+    "code": "CSC367",
+    "title": "Human Computer Interaction",
+    "creditHours": 2,
+    "semester": 6,
+    "department": "Computing",
+    "totalSeats": 60,
+    "enrolledCount": 1
+  },
+  {
+    "code": "CSC481",
+    "title": "Final Year Project II",
+    "creditHours": 3,
+    "semester": 8,
+    "department": "Computing",
+    "totalSeats": 60,
+    "enrolledCount": 0
+  },
+  {
+    "code": "CSC482",
+    "title": "Distributed Systems",
+    "creditHours": 3,
+    "semester": 8,
+    "department": "Computing",
+    "totalSeats": 60,
+    "enrolledCount": 0
+  },
+  {
+    "code": "CSC483",
+    "title": "Machine Learning",
+    "creditHours": 3,
+    "semester": 8,
+    "department": "Computing",
+    "totalSeats": 60,
+    "enrolledCount": 0
+  },
+  {
+    "code": "CSC484",
+    "title": "Professional Practices",
+    "creditHours": 2,
+    "semester": 8,
+    "department": "Computing",
+    "totalSeats": 60,
+    "enrolledCount": 0
+  },
+  {
+    "code": "CSC485",
+    "title": "Entrepreneurship",
+    "creditHours": 2,
+    "semester": 8,
+    "department": "Computing",
+    "totalSeats": 4,
+    "enrolledCount": 0
+  }
+]

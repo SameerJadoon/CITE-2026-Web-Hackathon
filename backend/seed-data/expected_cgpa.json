@@ -1,0 +1,1202 @@
+[
+  {
+    "rollNumber": "FA26-BAI-001",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 3.8
+  },
+  {
+    "rollNumber": "FA26-BAI-002",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 1.16
+  },
+  {
+    "rollNumber": "FA26-BAI-003",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 3.49
+  },
+  {
+    "rollNumber": "FA26-BAI-004",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 2.82
+  },
+  {
+    "rollNumber": "FA26-BAI-005",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 3.22
+  },
+  {
+    "rollNumber": "FA26-BAI-006",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 2.4
+  },
+  {
+    "rollNumber": "FA26-BAI-007",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 3.07
+  },
+  {
+    "rollNumber": "FA26-BAI-008",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 3.71
+  },
+  {
+    "rollNumber": "FA26-BAI-009",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 1.62
+  },
+  {
+    "rollNumber": "FA26-BAI-010",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 3.09
+  },
+  {
+    "rollNumber": "FA26-BAI-011",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 3.13
+  },
+  {
+    "rollNumber": "FA26-BAI-012",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 3.62
+  },
+  {
+    "rollNumber": "FA26-BAI-013",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 3.58
+  },
+  {
+    "rollNumber": "FA26-BCS-001",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 2.69
+  },
+  {
+    "rollNumber": "FA26-BCS-002",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 2.4
+  },
+  {
+    "rollNumber": "FA26-BCS-003",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 3.22
+  },
+  {
+    "rollNumber": "FA26-BCS-004",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 3.62
+  },
+  {
+    "rollNumber": "FA26-BCS-005",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 4.0
+  },
+  {
+    "rollNumber": "FA26-BCS-006",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 1.6
+  },
+  {
+    "rollNumber": "FA26-BCS-007",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 1.33
+  },
+  {
+    "rollNumber": "FA26-BCS-008",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 1.22
+  },
+  {
+    "rollNumber": "FA26-BCS-009",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 2.27
+  },
+  {
+    "rollNumber": "FA26-BCS-010",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 1.47
+  },
+  {
+    "rollNumber": "FA26-BCS-011",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 2.98
+  },
+  {
+    "rollNumber": "FA26-BCS-012",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 1.87
+  },
+  {
+    "rollNumber": "FA26-BCS-013",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 3.51
+  },
+  {
+    "rollNumber": "FA26-BCS-014",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 3.11
+  },
+  {
+    "rollNumber": "FA26-BSE-001",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 2.33
+  },
+  {
+    "rollNumber": "FA26-BSE-002",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 2.73
+  },
+  {
+    "rollNumber": "FA26-BSE-003",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 3.27
+  },
+  {
+    "rollNumber": "FA26-BSE-004",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 2.87
+  },
+  {
+    "rollNumber": "FA26-BSE-005",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 2.93
+  },
+  {
+    "rollNumber": "FA26-BSE-006",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 4.0
+  },
+  {
+    "rollNumber": "FA26-BSE-007",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 2.15
+  },
+  {
+    "rollNumber": "FA26-BSE-008",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 3.76
+  },
+  {
+    "rollNumber": "FA26-BSE-009",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 3.62
+  },
+  {
+    "rollNumber": "FA26-BSE-010",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 3.58
+  },
+  {
+    "rollNumber": "FA26-BSE-011",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 2.87
+  },
+  {
+    "rollNumber": "FA26-BSE-012",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 3.93
+  },
+  {
+    "rollNumber": "FA26-BSE-013",
+    "completedSemesters": 1,
+    "totalCreditHours": 15,
+    "expectedCGPA": 3.56
+  },
+  {
+    "rollNumber": "FA25-BAI-001",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 1.58
+  },
+  {
+    "rollNumber": "FA25-BAI-002",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 2.62
+  },
+  {
+    "rollNumber": "FA25-BAI-003",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 3.28
+  },
+  {
+    "rollNumber": "FA25-BAI-004",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 2.95
+  },
+  {
+    "rollNumber": "FA25-BAI-005",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 3.17
+  },
+  {
+    "rollNumber": "FA25-BAI-006",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 3.67
+  },
+  {
+    "rollNumber": "FA25-BAI-007",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 3.77
+  },
+  {
+    "rollNumber": "FA25-BAI-008",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 2.89
+  },
+  {
+    "rollNumber": "FA25-BAI-009",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 2.7
+  },
+  {
+    "rollNumber": "FA25-BAI-010",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 3.1
+  },
+  {
+    "rollNumber": "FA25-BAI-011",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 2.64
+  },
+  {
+    "rollNumber": "FA25-BAI-012",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 1.12
+  },
+  {
+    "rollNumber": "FA25-BAI-013",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 3.03
+  },
+  {
+    "rollNumber": "FA25-BAI-014",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 3.14
+  },
+  {
+    "rollNumber": "FA25-BAI-015",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 3.16
+  },
+  {
+    "rollNumber": "FA25-BAI-016",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 2.09
+  },
+  {
+    "rollNumber": "FA25-BAI-017",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 3.43
+  },
+  {
+    "rollNumber": "FA25-BAI-018",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 2.11
+  },
+  {
+    "rollNumber": "FA25-BAI-019",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 2.06
+  },
+  {
+    "rollNumber": "FA25-BCS-001",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 2.99
+  },
+  {
+    "rollNumber": "FA25-BCS-002",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 3.03
+  },
+  {
+    "rollNumber": "FA25-BCS-003",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 3.01
+  },
+  {
+    "rollNumber": "FA25-BCS-004",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 2.91
+  },
+  {
+    "rollNumber": "FA25-BCS-005",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 1.37
+  },
+  {
+    "rollNumber": "FA25-BCS-006",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 2.79
+  },
+  {
+    "rollNumber": "FA25-BCS-007",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 3.04
+  },
+  {
+    "rollNumber": "FA25-BCS-008",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 3.36
+  },
+  {
+    "rollNumber": "FA25-BCS-009",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 3.79
+  },
+  {
+    "rollNumber": "FA25-BCS-010",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 2.97
+  },
+  {
+    "rollNumber": "FA25-BCS-011",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 3.01
+  },
+  {
+    "rollNumber": "FA25-BCS-012",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 3.52
+  },
+  {
+    "rollNumber": "FA25-BCS-013",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 3.28
+  },
+  {
+    "rollNumber": "FA25-BCS-014",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 2.61
+  },
+  {
+    "rollNumber": "FA25-BCS-015",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 3.27
+  },
+  {
+    "rollNumber": "FA25-BCS-016",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 2.58
+  },
+  {
+    "rollNumber": "FA25-BCS-017",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 2.94
+  },
+  {
+    "rollNumber": "FA25-BCS-018",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 3.64
+  },
+  {
+    "rollNumber": "FA25-BCS-019",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 2.85
+  },
+  {
+    "rollNumber": "FA25-BCS-020",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 3.18
+  },
+  {
+    "rollNumber": "FA25-BCS-021",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 3.23
+  },
+  {
+    "rollNumber": "FA25-BCS-022",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 2.28
+  },
+  {
+    "rollNumber": "FA25-BSE-001",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 0.94
+  },
+  {
+    "rollNumber": "FA25-BSE-002",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 2.55
+  },
+  {
+    "rollNumber": "FA25-BSE-003",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 2.99
+  },
+  {
+    "rollNumber": "FA25-BSE-004",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 2.84
+  },
+  {
+    "rollNumber": "FA25-BSE-005",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 2.28
+  },
+  {
+    "rollNumber": "FA25-BSE-006",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 2.88
+  },
+  {
+    "rollNumber": "FA25-BSE-007",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 1.47
+  },
+  {
+    "rollNumber": "FA25-BSE-008",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 3.12
+  },
+  {
+    "rollNumber": "FA25-BSE-009",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 1.62
+  },
+  {
+    "rollNumber": "FA25-BSE-010",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 2.88
+  },
+  {
+    "rollNumber": "FA25-BSE-011",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 1.39
+  },
+  {
+    "rollNumber": "FA25-BSE-012",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 3.4
+  },
+  {
+    "rollNumber": "FA25-BSE-013",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 3.6
+  },
+  {
+    "rollNumber": "FA25-BSE-014",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 3.67
+  },
+  {
+    "rollNumber": "FA25-BSE-015",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 3.04
+  },
+  {
+    "rollNumber": "FA25-BSE-016",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 3.92
+  },
+  {
+    "rollNumber": "FA25-BSE-017",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 3.4
+  },
+  {
+    "rollNumber": "FA25-BSE-018",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 3.18
+  },
+  {
+    "rollNumber": "FA25-BSE-019",
+    "completedSemesters": 3,
+    "totalCreditHours": 47,
+    "expectedCGPA": 0.86
+  },
+  {
+    "rollNumber": "FA24-BAI-001",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 3.68
+  },
+  {
+    "rollNumber": "FA24-BAI-002",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 2.1
+  },
+  {
+    "rollNumber": "FA24-BAI-003",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 3.48
+  },
+  {
+    "rollNumber": "FA24-BAI-004",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 2.79
+  },
+  {
+    "rollNumber": "FA24-BAI-005",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 2.92
+  },
+  {
+    "rollNumber": "FA24-BAI-006",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 3.2
+  },
+  {
+    "rollNumber": "FA24-BAI-007",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 3.43
+  },
+  {
+    "rollNumber": "FA24-BAI-008",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 1.96
+  },
+  {
+    "rollNumber": "FA24-BAI-009",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 2.87
+  },
+  {
+    "rollNumber": "FA24-BAI-010",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 3.02
+  },
+  {
+    "rollNumber": "FA24-BAI-011",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 2.84
+  },
+  {
+    "rollNumber": "FA24-BAI-012",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 3.58
+  },
+  {
+    "rollNumber": "FA24-BAI-013",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 3.02
+  },
+  {
+    "rollNumber": "FA24-BAI-014",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 3.2
+  },
+  {
+    "rollNumber": "FA24-BAI-015",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 2.83
+  },
+  {
+    "rollNumber": "FA24-BAI-016",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 2.72
+  },
+  {
+    "rollNumber": "FA24-BAI-017",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 3.7
+  },
+  {
+    "rollNumber": "FA24-BAI-018",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 2.55
+  },
+  {
+    "rollNumber": "FA24-BAI-019",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 2.99
+  },
+  {
+    "rollNumber": "FA24-BAI-020",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 1.15
+  },
+  {
+    "rollNumber": "FA24-BAI-021",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 2.78
+  },
+  {
+    "rollNumber": "FA24-BAI-022",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 2.41
+  },
+  {
+    "rollNumber": "FA24-BAI-023",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 2.54
+  },
+  {
+    "rollNumber": "FA24-BCS-001",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 3.25
+  },
+  {
+    "rollNumber": "FA24-BCS-002",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 3.08
+  },
+  {
+    "rollNumber": "FA24-BCS-003",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 3.05
+  },
+  {
+    "rollNumber": "FA24-BCS-004",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 3.12
+  },
+  {
+    "rollNumber": "FA24-BCS-005",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 2.33
+  },
+  {
+    "rollNumber": "FA24-BCS-006",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 3.35
+  },
+  {
+    "rollNumber": "FA24-BCS-007",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 1.97
+  },
+  {
+    "rollNumber": "FA24-BCS-008",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 3.4
+  },
+  {
+    "rollNumber": "FA24-BCS-009",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 3.53
+  },
+  {
+    "rollNumber": "FA24-BCS-010",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 3.63
+  },
+  {
+    "rollNumber": "FA24-BCS-011",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 2.28
+  },
+  {
+    "rollNumber": "FA24-BCS-012",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 2.97
+  },
+  {
+    "rollNumber": "FA24-BCS-013",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 2.46
+  },
+  {
+    "rollNumber": "FA24-BCS-014",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 1.68
+  },
+  {
+    "rollNumber": "FA24-BCS-015",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 3.44
+  },
+  {
+    "rollNumber": "FA24-BCS-016",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 1.96
+  },
+  {
+    "rollNumber": "FA24-BCS-017",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 2.78
+  },
+  {
+    "rollNumber": "FA24-BCS-018",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 3.0
+  },
+  {
+    "rollNumber": "FA24-BCS-019",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 3.04
+  },
+  {
+    "rollNumber": "FA24-BCS-020",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 2.99
+  },
+  {
+    "rollNumber": "FA24-BCS-021",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 3.61
+  },
+  {
+    "rollNumber": "FA24-BCS-022",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 1.5
+  },
+  {
+    "rollNumber": "FA24-BCS-023",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 3.42
+  },
+  {
+    "rollNumber": "FA24-BCS-024",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 3.53
+  },
+  {
+    "rollNumber": "FA24-BCS-025",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 3.07
+  },
+  {
+    "rollNumber": "FA24-BSE-001",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 3.4
+  },
+  {
+    "rollNumber": "FA24-BSE-002",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 2.99
+  },
+  {
+    "rollNumber": "FA24-BSE-003",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 3.13
+  },
+  {
+    "rollNumber": "FA24-BSE-004",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 2.72
+  },
+  {
+    "rollNumber": "FA24-BSE-005",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 2.59
+  },
+  {
+    "rollNumber": "FA24-BSE-006",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 2.64
+  },
+  {
+    "rollNumber": "FA24-BSE-007",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 1.52
+  },
+  {
+    "rollNumber": "FA24-BSE-008",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 3.23
+  },
+  {
+    "rollNumber": "FA24-BSE-009",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 2.64
+  },
+  {
+    "rollNumber": "FA24-BSE-010",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 2.64
+  },
+  {
+    "rollNumber": "FA24-BSE-011",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 2.31
+  },
+  {
+    "rollNumber": "FA24-BSE-012",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 2.93
+  },
+  {
+    "rollNumber": "FA24-BSE-013",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 0.95
+  },
+  {
+    "rollNumber": "FA24-BSE-014",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 1.19
+  },
+  {
+    "rollNumber": "FA24-BSE-015",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 2.3
+  },
+  {
+    "rollNumber": "FA24-BSE-016",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 3.54
+  },
+  {
+    "rollNumber": "FA24-BSE-017",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 3.12
+  },
+  {
+    "rollNumber": "FA24-BSE-018",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 3.48
+  },
+  {
+    "rollNumber": "FA24-BSE-019",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 3.15
+  },
+  {
+    "rollNumber": "FA24-BSE-020",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 3.24
+  },
+  {
+    "rollNumber": "FA24-BSE-021",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 3.07
+  },
+  {
+    "rollNumber": "FA24-BSE-022",
+    "completedSemesters": 5,
+    "totalCreditHours": 80,
+    "expectedCGPA": 3.5
+  },
+  {
+    "rollNumber": "FA23-BAI-001",
+    "completedSemesters": 7,
+    "totalCreditHours": 114,
+    "expectedCGPA": 2.07
+  },
+  {
+    "rollNumber": "FA23-BAI-002",
+    "completedSemesters": 7,
+    "totalCreditHours": 114,
+    "expectedCGPA": 3.17
+  },
+  {
+    "rollNumber": "FA23-BAI-003",
+    "completedSemesters": 7,
+    "totalCreditHours": 114,
+    "expectedCGPA": 3.05
+  },
+  {
+    "rollNumber": "FA23-BAI-004",
+    "completedSemesters": 7,
+    "totalCreditHours": 114,
+    "expectedCGPA": 2.57
+  },
+  {
+    "rollNumber": "FA23-BAI-005",
+    "completedSemesters": 7,
+    "totalCreditHours": 114,
+    "expectedCGPA": 3.6
+  },
+  {
+    "rollNumber": "FA23-BAI-006",
+    "completedSemesters": 7,
+    "totalCreditHours": 114,
+    "expectedCGPA": 3.39
+  },
+  {
+    "rollNumber": "FA23-BAI-007",
+    "completedSemesters": 7,
+    "totalCreditHours": 114,
+    "expectedCGPA": 2.4
+  },
+  {
+    "rollNumber": "FA23-BAI-008",
+    "completedSemesters": 7,
+    "totalCreditHours": 114,
+    "expectedCGPA": 3.28
+  },
+  {
+    "rollNumber": "FA23-BAI-009",
+    "completedSemesters": 7,
+    "totalCreditHours": 114,
+    "expectedCGPA": 3.65
+  },
+  {
+    "rollNumber": "FA23-BCS-001",
+    "completedSemesters": 7,
+    "totalCreditHours": 114,
+    "expectedCGPA": 3.68
+  },
+  {
+    "rollNumber": "FA23-BCS-002",
+    "completedSemesters": 7,
+    "totalCreditHours": 114,
+    "expectedCGPA": 3.71
+  },
+  {
+    "rollNumber": "FA23-BCS-003",
+    "completedSemesters": 7,
+    "totalCreditHours": 114,
+    "expectedCGPA": 1.91
+  },
+  {
+    "rollNumber": "FA23-BCS-004",
+    "completedSemesters": 7,
+    "totalCreditHours": 114,
+    "expectedCGPA": 3.62
+  },
+  {
+    "rollNumber": "FA23-BCS-005",
+    "completedSemesters": 7,
+    "totalCreditHours": 114,
+    "expectedCGPA": 3.36
+  },
+  {
+    "rollNumber": "FA23-BCS-006",
+    "completedSemesters": 7,
+    "totalCreditHours": 114,
+    "expectedCGPA": 2.73
+  },
+  {
+    "rollNumber": "FA23-BCS-007",
+    "completedSemesters": 7,
+    "totalCreditHours": 114,
+    "expectedCGPA": 2.52
+  },
+  {
+    "rollNumber": "FA23-BCS-008",
+    "completedSemesters": 7,
+    "totalCreditHours": 114,
+    "expectedCGPA": 2.63
+  },
+  {
+    "rollNumber": "FA23-BCS-009",
+    "completedSemesters": 7,
+    "totalCreditHours": 114,
+    "expectedCGPA": 3.47
+  },
+  {
+    "rollNumber": "FA23-BCS-010",
+    "completedSemesters": 7,
+    "totalCreditHours": 114,
+    "expectedCGPA": 2.92
+  },
+  {
+    "rollNumber": "FA23-BCS-011",
+    "completedSemesters": 7,
+    "totalCreditHours": 114,
+    "expectedCGPA": 2.97
+  },
+  {
+    "rollNumber": "FA23-BSE-001",
+    "completedSemesters": 7,
+    "totalCreditHours": 114,
+    "expectedCGPA": 2.57
+  },
+  {
+    "rollNumber": "FA23-BSE-002",
+    "completedSemesters": 7,
+    "totalCreditHours": 114,
+    "expectedCGPA": 2.91
+  },
+  {
+    "rollNumber": "FA23-BSE-003",
+    "completedSemesters": 7,
+    "totalCreditHours": 114,
+    "expectedCGPA": 2.94
+  },
+  {
+    "rollNumber": "FA23-BSE-004",
+    "completedSemesters": 7,
+    "totalCreditHours": 114,
+    "expectedCGPA": 3.19
+  },
+  {
+    "rollNumber": "FA23-BSE-005",
+    "completedSemesters": 7,
+    "totalCreditHours": 114,
+    "expectedCGPA": 2.09
+  },
+  {
+    "rollNumber": "FA23-BSE-006",
+    "completedSemesters": 7,
+    "totalCreditHours": 114,
+    "expectedCGPA": 2.63
+  },
+  {
+    "rollNumber": "FA23-BSE-007",
+    "completedSemesters": 7,
+    "totalCreditHours": 114,
+    "expectedCGPA": 3.15
+  },
+  {
+    "rollNumber": "FA23-BSE-008",
+    "completedSemesters": 7,
+    "totalCreditHours": 114,
+    "expectedCGPA": 3.35
+  },
+  {
+    "rollNumber": "FA23-BSE-009",
+    "completedSemesters": 7,
+    "totalCreditHours": 114,
+    "expectedCGPA": 3.14
+  },
+  {
+    "rollNumber": "FA23-BSE-010",
+    "completedSemesters": 7,
+    "totalCreditHours": 114,
+    "expectedCGPA": 1.8
+  }
+]
